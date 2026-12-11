@@ -1,5 +1,14 @@
 {
  "app_url": "https://curious-byte-chaos-lab.onrender.com",
  "_note": "app_url verified live 2026-12-10. Set episode_url after the YouTube upload, then re-run production/publishing/make_metadata.py.",
- "episode_url": null
+ "episode_url": "https://youtu.be/S2Az11VvbK4",
+ "published": {
+  "episode": {
+   "url": "https://youtu.be/S2Az11VvbK4",
+   "title": "The Butterfly Effect Is Real. We Tested It !"
+  },
+  "short1": "https://youtube.com/shorts/nSMV-Yu0a5c",
+  "short2": "https://youtube.com/shorts/2Xrp5JmLkhU",
+  "short3": "https://youtube.com/shorts/BzXU-itYFFs"
+ }
 }

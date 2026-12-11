@@ -13,7 +13,7 @@ A pendulum is about as predictable as physics gets. Newton's laws, gravity, two 
 We tested it.
 
 **Watch the full experiment on YouTube:**
-▶️ [We Changed an Angle by 0.001°. Everything Changed.]([EPISODE URL])
+▶️ [We Changed an Angle by 0.001°. Everything Changed.](https://youtu.be/S2Az11VvbK4)
 
 ### Meet Byte and Logic
 
@@ -43,7 +43,7 @@ That was our first worry. Computers round numbers, and rounding errors could be 
 
 We also measured where the computer's own error catches up with the physics. For this pair, that happens after **17.2 seconds**. Everything we show stays inside that window.
 
-🎬 *The slow-motion replay and the 500-pendulum version are much better as video:* [EPISODE URL]
+🎬 *The slow-motion replay and the 500-pendulum version are much better as video:* https://youtu.be/S2Az11VvbK4
 
 ### How small does the difference have to be?
 

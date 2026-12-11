@@ -15,7 +15,7 @@ What happens after 15 seconds?
 
 Answer: completely different. The tips are 10 cm apart after 8.82 s and more than 1 m apart after 11.7 s.
 The strangest part: measuring the start 1,000× more precisely only buys about 7 more seconds of prediction.
-Full experiment: [EPISODE URL]
+Full experiment: https://youtu.be/S2Az11VvbK4
 
 ## 3. "Test next?" poll
 
