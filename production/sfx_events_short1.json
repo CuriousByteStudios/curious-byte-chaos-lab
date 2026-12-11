@@ -1,0 +1,42 @@
+[
+{
+"t": 8.623,
+"type": "tick",
+"gain": 0.9
+},
+{
+"t": 9.452,
+"type": "tick",
+"gain": 0.9
+},
+{
+"t": 10.195,
+"type": "tick",
+"gain": 0.9
+},
+{
+"t": 10.582,
+"type": "whoosh",
+"gain": 0.35
+},
+{
+"t": 10.582,
+"type": "pulse",
+"gain": 1
+},
+{
+"t": 19.406,
+"type": "boom",
+"gain": 0.8
+},
+{
+"t": 24.182,
+"type": "whoosh",
+"gain": 0.35
+},
+{
+"t": 24.682,
+"type": "swell",
+"gain": 0.7
+}
+]

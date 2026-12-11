@@ -1,0 +1,2215 @@
+{
+ "episode": {
+  "name": "episode",
+  "fps": 60,
+  "total": 332.3764,
+  "scenes": [
+   {
+    "id": "cold",
+    "start": 0.0,
+    "dur": 16.9595,
+    "lines": [
+     {
+      "spk": "logic",
+      "spoken": "These two pendulums obey exactly the same laws of physics. Same gravity. Same mass. Same length.",
+      "caption": "These two pendulums obey exactly the same laws of physics. Same gravity. Same mass. Same length.",
+      "t0": 1.2,
+      "d": 6.697,
+      "sents": [
+       [
+        0.1,
+        3.8242574,
+        "These two pendulums obey exactly the same laws of physics."
+       ],
+       [
+        3.8742574,
+        1.1881188,
+        "Same gravity."
+       ],
+       [
+        5.0623762,
+        1.1633663,
+        "Same mass."
+       ],
+       [
+        6.2257426,
+        1.0643564,
+        "Same length."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "We changed just one starting angle... by a thousandth of a degree.",
+      "caption": "We changed just one starting angle\u2026 by a thousandth of a degree.",
+      "t0": 8.317,
+      "d": 3.2464,
+      "sents": [
+       [
+        0.1,
+        3.7623762,
+        "We changed just one starting angle... by a thousandth of a degree."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "Watch what happens.",
+      "caption": "Watch what happens.",
+      "t0": 11.9833,
+      "d": 0.7762,
+      "sents": [
+       [
+        0.1,
+        1.2995049,
+        "Watch what happens."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "title",
+    "start": 16.9595,
+    "dur": 6.5,
+    "lines": []
+   },
+   {
+    "id": "build",
+    "start": 23.4595,
+    "dur": 25.6426,
+    "lines": [
+     {
+      "spk": "logic",
+      "spoken": "A double pendulum is just a pendulum hanging from another pendulum.",
+      "caption": "A double pendulum is just a pendulum hanging from another pendulum.",
+      "t0": 0.6,
+      "d": 2.9968,
+      "sents": [
+       [
+        0.1,
+        3.5148515,
+        "A double pendulum is just a pendulum hanging from another pendulum."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "Ours is a simulation. Two one-kilogram weights. Two one-metre rods. Earth's gravity. No friction, no air, and no randomness anywhere.",
+      "caption": "Ours is a simulation. Two 1 kg weights. Two 1 m rods. Earth's gravity. No friction, no air, and no randomness anywhere.",
+      "t0": 4.0168,
+      "d": 8.9476,
+      "sents": [
+       [
+        0.1,
+        1.7326732,
+        "Ours is a simulation."
+       ],
+       [
+        1.7826732,
+        1.6831683,
+        "Two one-kilogram weights."
+       ],
+       [
+        3.4658416,
+        1.4851485,
+        "Two one-metre rods."
+       ],
+       [
+        4.9509901,
+        1.1881188,
+        "Earth's gravity."
+       ],
+       [
+        6.1391089,
+        3.3910891,
+        "No friction, no air, and no randomness anywhere."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "Its motion follows exact equations. Give them a starting position, and they decide everything that happens next.",
+      "caption": "Its motion follows exact equations. Give them a starting position, and they decide everything that happens next.",
+      "t0": 13.3843,
+      "d": 6.1012,
+      "sents": [
+       [
+        0.1,
+        2.5,
+        "Its motion follows exact equations."
+       ],
+       [
+        2.55,
+        4.1336634,
+        "Give them a starting position, and they decide everything that happens next."
+       ]
+      ]
+     },
+     {
+      "spk": "byte",
+      "spoken": "So if I know exactly how it starts, I know how it ends?",
+      "caption": "So if I know exactly how it starts, I know how it ends?",
+      "t0": 19.8255,
+      "d": 2.8052,
+      "sents": [
+       [
+        0.1,
+        3.3452382,
+        "So if I know exactly how it starts, I know how it ends?"
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "That's the idea. Let's test it.",
+      "caption": "That's the idea. Let's test it.",
+      "t0": 22.9707,
+      "d": 1.8719,
+      "sents": [
+       [
+        0.1,
+        1.3366336,
+        "That's the idea."
+       ],
+       [
+        1.3866336,
+        1.0891089,
+        "Let's test it."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "challenge",
+    "start": 49.1022,
+    "dur": 22.705,
+    "lines": [
+     {
+      "spk": "logic",
+      "spoken": "Two identical pendulums, released from rest. The top rod starts at a hundred and twenty degrees.",
+      "caption": "Two identical pendulums, released from rest. The top rod starts at 120 degrees.",
+      "t0": 0.4,
+      "d": 5.34,
+      "sents": [
+       [
+        0.1,
+        2.970297,
+        "Two identical pendulums, released from rest."
+       ],
+       [
+        3.020297,
+        2.8960396,
+        "The top rod starts at a hundred and twenty degrees."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "Pendulum B starts one thousandth of a degree further round. At the tip, that's a gap of seventeen thousandths of a millimetre.",
+      "caption": "Pendulum B starts 0.001 degrees further round. At the tip, that's a gap of 0.017 millimetres.",
+      "t0": 6.16,
+      "d": 6.4271,
+      "sents": [
+       [
+        0.1,
+        3.3168317,
+        "Pendulum B starts one thousandth of a degree further round."
+       ],
+       [
+        3.3668317,
+        3.6509901,
+        "At the tip, that's a gap of seventeen thousandths of a millimetre."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "So what happens? Do they stay together, drift apart slowly, or end up doing completely different things?",
+      "caption": "So what happens? Do they stay together, drift apart slowly, or end up doing completely different things?",
+      "t0": 13.0071,
+      "d": 5.7214,
+      "sents": [
+       [
+        0.1,
+        1.2623762,
+        "So what happens?"
+       ],
+       [
+        1.3123762,
+        4.9876238,
+        "Do they stay together, drift apart slowly, or end up doing completely different things?"
+       ]
+      ]
+     },
+     {
+      "spk": "byte",
+      "spoken": "Surely a difference that small can't matter much.",
+      "caption": "Surely a difference that small can't matter much.",
+      "t0": 19.0685,
+      "d": 2.4365,
+      "sents": [
+       [
+        0.1,
+        2.9404763,
+        "Surely a difference that small can't matter much."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "release",
+    "start": 71.8071,
+    "dur": 15.8675,
+    "lines": [
+     {
+      "spk": "logic",
+      "spoken": "For the first few seconds, they move as one. Pendulum B's ghost sits right on top of A.",
+      "caption": "For the first few seconds, they move as one. Pendulum B's ghost sits right on top of A.",
+      "t0": 4.0,
+      "d": 4.7638,
+      "sents": [
+       [
+        0.1,
+        2.6856435,
+        "For the first few seconds, they move as one."
+       ],
+       [
+        2.7356435,
+        2.5866336,
+        "Pendulum B's ghost sits right on top of A."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "Just after six seconds, the tips are one centimetre apart.",
+      "caption": "Just after 6 seconds, the tips are 1 centimetre apart.",
+      "t0": 9.55,
+      "d": 3.162,
+      "sents": [
+       [
+        0.1,
+        3.6881188,
+        "Just after six seconds, the tips are one centimetre apart."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "At eight point eight seconds, ten centimetres.",
+      "caption": "At 8.8 seconds, 10 centimetres.",
+      "t0": 13.132,
+      "d": 2.4355,
+      "sents": [
+       [
+        0.1,
+        2.9579208,
+        "At eight point eight seconds, ten centimetres."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "separate",
+    "start": 87.6747,
+    "dur": 17.2932,
+    "lines": [
+     {
+      "spk": "logic",
+      "spoken": "They even drifted back together for a moment. Then, at around eleven and a half seconds, they really split. More than a metre apart.",
+      "caption": "They even drifted back together for a moment. Then, at around 11.5 seconds, they really split. More than a metre apart.",
+      "t0": 0.2,
+      "d": 7.7295,
+      "sents": [
+       [
+        0.1,
+        2.5,
+        "They even drifted back together for a moment."
+       ],
+       [
+        2.55,
+        4.2450495,
+        "Then, at around eleven and a half seconds, they really split."
+       ],
+       [
+        6.7950495,
+        1.5222772,
+        "More than a metre apart."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "Nothing changed in the laws of physics. That tiny difference at the start simply grew, until the two pendulums were doing completely different things.",
+      "caption": "Nothing changed in the laws of physics. That tiny difference at the start simply grew, until the two pendulums were doing completely different things.",
+      "t0": 8.3495,
+      "d": 7.9437,
+      "sents": [
+       [
+        0.1,
+        2.4257425,
+        "Nothing changed in the laws of physics."
+       ],
+       [
+        2.4757425,
+        6.0519802,
+        "That tiny difference at the start simply grew, until the two pendulums were doing completely different things."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "solvers",
+    "start": 104.9679,
+    "dur": 17.37,
+    "lines": [
+     {
+      "spk": "byte",
+      "spoken": "Hang on. Couldn't that just be the computer rounding numbers?",
+      "caption": "Hang on. Couldn't that just be the computer rounding numbers?",
+      "t0": 0.3,
+      "d": 3.0328,
+      "sents": [
+       [
+        0.1,
+        1.0238095,
+        "Hang on."
+       ],
+       [
+        1.0738095,
+        2.5476191,
+        "Couldn't that just be the computer rounding numbers?"
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "We checked. Eight different solver settings, from coarse to extremely precise, all agree on when they separate, to within a ten-thousandth of a second.",
+      "caption": "We checked. Eight different solver settings, from coarse to extremely precise, all agree on when they separate, to within 1/10,000 of a second.",
+      "t0": 3.6728,
+      "d": 7.682,
+      "sents": [
+       [
+        0.1,
+        0.9653465,
+        "We checked."
+       ],
+       [
+        1.0153465,
+        7.2524753,
+        "Eight different solver settings, from coarse to extremely precise, all agree on when they separate, to within a ten-thousandth of a second."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "Rounding errors only catch up after seventeen seconds. Long after the pendulums have parted.",
+      "caption": "Rounding errors only catch up after 17 seconds. Long after the pendulums have parted.",
+      "t0": 11.7748,
+      "d": 4.7951,
+      "sents": [
+       [
+        0.1,
+        3.279703,
+        "Rounding errors only catch up after seventeen seconds."
+       ],
+       [
+        3.329703,
+        2.0420792,
+        "Long after the pendulums have parted."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "replay",
+    "start": 122.3378,
+    "dur": 18.7217,
+    "lines": [
+     {
+      "spk": "logic",
+      "spoken": "Here it is again, at quarter speed.",
+      "caption": "Here it is again, at quarter speed.",
+      "t0": 0.6,
+      "d": 1.6721,
+      "sents": [
+       [
+        0.1,
+        2.190594,
+        "Here it is again, at quarter speed."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "The difference was there from the very first moment. It was just too small to see.",
+      "caption": "The difference was there from the very first moment. It was just too small to see.",
+      "t0": 2.6921,
+      "d": 4.032,
+      "sents": [
+       [
+        0.1,
+        2.7475247,
+        "The difference was there from the very first moment."
+       ],
+       [
+        2.7975247,
+        1.7945544,
+        "It was just too small to see."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "On this graph, each gridline is ten times bigger than the one below. The gap climbs in a rough straight line. That's exponential growth. On average, it doubles every seven tenths of a second.",
+      "caption": "On this graph, each gridline is 10 times bigger than the one below. The gap climbs in a rough straight line. That's exponential growth. On average, it doubles every 0.7 seconds.",
+      "t0": 7.1441,
+      "d": 10.7775,
+      "sents": [
+       [
+        0.1,
+        4.0594059,
+        "On this graph, each gridline is ten times bigger than the one below."
+       ],
+       [
+        4.1094059,
+        2.1658416,
+        "The gap climbs in a rough straight line."
+       ],
+       [
+        6.2752475,
+        1.7821782,
+        "That's exponential growth."
+       ],
+       [
+        8.0574258,
+        3.3168317,
+        "On average, it doubles every seven tenths of a second."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "sweep",
+    "start": 141.0595,
+    "dur": 29.3322,
+    "lines": [
+     {
+      "spk": "byte",
+      "spoken": "So how small does the difference have to be before it stops mattering?",
+      "caption": "So how small does the difference have to be before it stops mattering?",
+      "t0": 0.4,
+      "d": 3.1803,
+      "sents": [
+       [
+        0.1,
+        3.6428573,
+        "So how small does the difference have to be before it stops mattering?"
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "We tried starting differences from one degree, all the way down to a millionth of a degree. Plus one exact copy.",
+      "caption": "We tried starting differences from 1 degree, all the way down to a millionth of a degree. Plus one exact copy.",
+      "t0": 3.9203,
+      "d": 5.8632,
+      "sents": [
+       [
+        0.1,
+        4.7648515,
+        "We tried starting differences from one degree, all the way down to a millionth of a degree."
+       ],
+       [
+        4.8148515,
+        1.6212871,
+        "Plus one exact copy."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "The exact copy never separates. Not even slightly. Same start, same future. That's what deterministic means.",
+      "caption": "The exact copy never separates. Not even slightly. Same start, same future. That's what deterministic means.",
+      "t0": 10.2035,
+      "d": 7.0456,
+      "sents": [
+       [
+        0.1,
+        2.2772277,
+        "The exact copy never separates."
+       ],
+       [
+        2.3272277,
+        1.3242574,
+        "Not even slightly."
+       ],
+       [
+        3.6514851,
+        2.0668317,
+        "Same start, same future."
+       ],
+       [
+        5.7183168,
+        1.9059406,
+        "That's what deterministic means."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "Everything else separates eventually. A millionth of a degree held out for sixteen seconds.",
+      "caption": "Everything else separates eventually. A millionth of a degree held out for 16 seconds.",
+      "t0": 17.6691,
+      "d": 4.7004,
+      "sents": [
+       [
+        0.1,
+        2.0173267,
+        "Everything else separates eventually."
+       ],
+       [
+        2.0673267,
+        3.2054455,
+        "A millionth of a degree held out for sixteen seconds."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "Each time we made the starting error ten times smaller, we gained only about two and a third seconds.",
+      "caption": "Each time we made the starting error 10 times smaller, we gained only about 2\u2153 seconds.",
+      "t0": 22.7895,
+      "d": 5.5427,
+      "sents": [
+       [
+        0.1,
+        6.0643564,
+        "Each time we made the starting error ten times smaller, we gained only about two and a third seconds."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "butterfly",
+    "start": 170.3917,
+    "dur": 26.4913,
+    "lines": [
+     {
+      "spk": "logic",
+      "spoken": "Now, in the real world, nobody knows a starting angle perfectly.",
+      "caption": "Now, in the real world, nobody knows a starting angle perfectly.",
+      "t0": 0.5,
+      "d": 3.5487,
+      "sents": [
+       [
+        0.1,
+        4.0346535,
+        "Now, in the real world, nobody knows a starting angle perfectly."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "So instead of one pendulum, we released five hundred. Their starting angles differ by just a few thousandths of a degree.",
+      "caption": "So instead of one pendulum, we released 500. Their starting angles differ by just a few thousandths of a degree.",
+      "t0": 4.4687,
+      "d": 6.0809,
+      "sents": [
+       [
+        0.1,
+        3.0940594,
+        "So instead of one pendulum, we released five hundred."
+       ],
+       [
+        3.1440594,
+        3.490099,
+        "Their starting angles differ by just a few thousandths of a degree."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "For six seconds, they look like a single pendulum.",
+      "caption": "For six seconds, they look like a single pendulum.",
+      "t0": 10.9696,
+      "d": 2.402,
+      "sents": [
+       [
+        0.1,
+        2.9331683,
+        "For six seconds, they look like a single pendulum."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "Then they come apart. Every one follows the same equations. But their futures spread out across the space the pendulum can reach.",
+      "caption": "Then they come apart. Every one follows the same equations. But their futures spread out across the space the pendulum can reach.",
+      "t0": 13.7916,
+      "d": 6.6996,
+      "sents": [
+       [
+        0.1,
+        1.3366336,
+        "Then they come apart."
+       ],
+       [
+        1.3866336,
+        2.3267326,
+        "Every one follows the same equations."
+       ],
+       [
+        3.7133663,
+        3.5643564,
+        "But their futures spread out across the space the pendulum can reach."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "regular",
+    "start": 196.883,
+    "dur": 20.5051,
+    "lines": [
+     {
+      "spk": "byte",
+      "spoken": "So is every double pendulum chaotic?",
+      "caption": "So is every double pendulum chaotic?",
+      "t0": 0.3,
+      "d": 1.9566,
+      "sents": [
+       [
+        0.1,
+        2.4880953,
+        "So is every double pendulum chaotic?"
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "No. Release one gently, from ten degrees, and give it the same thousandth-of-a-degree nudge.",
+      "caption": "No. Release one gently, from 10 degrees, and give it the same 0.001-degree nudge.",
+      "t0": 2.5966,
+      "d": 5.0898,
+      "sents": [
+       [
+        0.1,
+        0.8168316,
+        "No."
+       ],
+       [
+        0.8668316,
+        4.789604,
+        "Release one gently, from ten degrees, and give it the same thousandth-of-a-degree nudge."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "After a full minute, the tips are still less than three hundredths of a millimetre apart.",
+      "caption": "After a full minute, the tips are still less than 0.03 millimetres apart.",
+      "t0": 8.1064,
+      "d": 4.3165,
+      "sents": [
+       [
+        0.1,
+        4.8391089,
+        "After a full minute, the tips are still less than three hundredths of a millimetre apart."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "A single pendulum drifts too, but slowly, and steadily. Chaos needs enough energy, and the right configuration.",
+      "caption": "A single pendulum drifts too, but slowly, and steadily. Chaos needs enough energy, and the right configuration.",
+      "t0": 12.8429,
+      "d": 6.6622,
+      "sents": [
+       [
+        0.1,
+        3.8613861,
+        "A single pendulum drifts too, but slowly, and steadily."
+       ],
+       [
+        3.9113861,
+        3.3044554,
+        "Chaos needs enough energy, and the right configuration."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "horizon",
+    "start": 217.3881,
+    "dur": 26.997,
+    "lines": [
+     {
+      "spk": "logic",
+      "spoken": "So, can we predict chaos? The real question is: how accurately, and for how long?",
+      "caption": "So, can we predict chaos? The real question is: how accurately, and for how long?",
+      "t0": 0.3,
+      "d": 5.4106,
+      "sents": [
+       [
+        0.1,
+        2.2648515,
+        "So, can we predict chaos?"
+       ],
+       [
+        2.3148515,
+        3.6757426,
+        "The real question is: how accurately, and for how long?"
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "Say a prediction is useful while it stays within ten centimetres of the real thing. That's this ring.",
+      "caption": "Say a prediction is useful while it stays within 10 centimetres of the real thing. That's this ring.",
+      "t0": 6.1306,
+      "d": 4.9998,
+      "sents": [
+       [
+        0.1,
+        4.3811881,
+        "Say a prediction is useful while it stays within ten centimetres of the real thing."
+       ],
+       [
+        4.4311881,
+        1.1262376,
+        "That's this ring."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "Start one thousandth of a degree off, and the prediction leaves the ring after eight point eight seconds.",
+      "caption": "Start 0.001 degrees off, and the prediction leaves the ring after 8.8 seconds.",
+      "t0": 11.5504,
+      "d": 4.9801,
+      "sents": [
+       [
+        0.1,
+        5.5074257,
+        "Start one thousandth of a degree off, and the prediction leaves the ring after eight point eight seconds."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "A better measurement buys time, but not much. A thousand times more precision adds about seven seconds. And if you ask for more accuracy, the horizon gets shorter.",
+      "caption": "A better measurement buys time, but not much. A thousand times more precision adds about 7 seconds. And if you ask for more accuracy, the horizon gets shorter.",
+      "t0": 16.9505,
+      "d": 9.2465,
+      "sents": [
+       [
+        0.1,
+        3.019802,
+        "A better measurement buys time, but not much."
+       ],
+       [
+        3.069802,
+        3.3539604,
+        "A thousand times more precision adds about seven seconds."
+       ],
+       [
+        6.4237624,
+        3.4034653,
+        "And if you ask for more accuracy, the horizon gets shorter."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "atlas",
+    "start": 244.3851,
+    "dur": 22.2364,
+    "lines": [
+     {
+      "spk": "logic",
+      "spoken": "And different starting positions behave very differently. So we mapped sixty-five thousand of them.",
+      "caption": "And different starting positions behave very differently. So we mapped 65,536 of them.",
+      "t0": 0.6,
+      "d": 4.9328,
+      "sents": [
+       [
+        0.1,
+        3.2178218,
+        "And different starting positions behave very differently."
+       ],
+       [
+        3.2678218,
+        2.2277227,
+        "So we mapped sixty-five thousand of them."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "Each pixel is one start. Bright means tiny differences grew fast. Dark means they stayed small, at least for the twenty seconds we watched.",
+      "caption": "Each pixel is one start. Bright means tiny differences grew fast. Dark means they stayed small, at least for the 20 seconds we watched.",
+      "t0": 5.9528,
+      "d": 7.8297,
+      "sents": [
+       [
+        0.1,
+        1.8440594,
+        "Each pixel is one start."
+       ],
+       [
+        1.8940594,
+        2.5618812,
+        "Bright means tiny differences grew fast."
+       ],
+       [
+        4.4559406,
+        3.960396,
+        "Dark means they stayed small, at least for the twenty seconds we watched."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "Gentle starts sit in the dark, calm middle. Our hero starts out here, outside the calm island, where tiny differences grow.",
+      "caption": "Gentle starts sit in the dark, calm middle. Our hero starts out here, outside the calm island, where tiny differences grow.",
+      "t0": 14.2025,
+      "d": 6.8338,
+      "sents": [
+       [
+        0.1,
+        2.5990099,
+        "Gentle starts sit in the dark, calm middle."
+       ],
+       [
+        2.6490099,
+        4.7524752,
+        "Our hero starts out here, outside the calm island, where tiny differences grow."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "matters",
+    "start": 266.6215,
+    "dur": 26.263,
+    "lines": [
+     {
+      "spk": "logic",
+      "spoken": "This sensitivity is part of why some systems are hard to forecast far ahead, even when we understand their physics.",
+      "caption": "This sensitivity is part of why some systems are hard to forecast far ahead, even when we understand their physics.",
+      "t0": 0.4,
+      "d": 6.1572,
+      "sents": [
+       [
+        0.1,
+        6.6831683,
+        "This sensitivity is part of why some systems are hard to forecast far ahead, even when we understand their physics."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "In nineteen sixty-three, the meteorologist Edward Lorenz found the same behaviour in a tiny model of the atmosphere. That's where the butterfly effect gets its name.",
+      "caption": "In 1963, the meteorologist Edward Lorenz found the same behaviour in a tiny model of the atmosphere. That's where the butterfly effect gets its name.",
+      "t0": 6.9772,
+      "d": 8.5243,
+      "sents": [
+       [
+        0.1,
+        6.6460396,
+        "In nineteen sixty-three, the meteorologist Edward Lorenz found the same behaviour in a tiny model of the atmosphere."
+       ],
+       [
+        6.6960396,
+        2.3886138,
+        "That's where the butterfly effect gets its name."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "Real weather is far more complicated than a pendulum. So this experiment can't tell you how long forecasts last. It shows the mechanism. Small uncertainties, growing.",
+      "caption": "Real weather is far more complicated than a pendulum. So this experiment can't tell you how long forecasts last. It shows the mechanism. Small uncertainties, growing.",
+      "t0": 15.9215,
+      "d": 9.3415,
+      "sents": [
+       [
+        0.1,
+        2.8960396,
+        "Real weather is far more complicated than a pendulum."
+       ],
+       [
+        2.9460396,
+        3.2920792,
+        "So this experiment can't tell you how long forecasts last."
+       ],
+       [
+        6.2381188,
+        1.509901,
+        "It shows the mechanism."
+       ],
+       [
+        7.7480198,
+        2.1658416,
+        "Small uncertainties, growing."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "payoff",
+    "start": 292.8845,
+    "dur": 12.5016,
+    "lines": [
+     {
+      "spk": "logic",
+      "spoken": "Chaos isn't the absence of rules. It's what can happen when precise rules make the future exquisitely sensitive to the past.",
+      "caption": "Chaos isn't the absence of rules. It's what can happen when precise rules make the future exquisitely sensitive to the past.",
+      "t0": 1.5,
+      "d": 6.5016,
+      "sents": [
+       [
+        0.1,
+        2.3514851,
+        "Chaos isn't the absence of rules."
+       ],
+       [
+        2.4014851,
+        4.6905941,
+        "It's what can happen when precise rules make the future exquisitely sensitive to the past."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "outro",
+    "start": 305.3861,
+    "dur": 26.9903,
+    "lines": [
+     {
+      "spk": "byte",
+      "spoken": "So we can know the rules, and still lose track of the future?",
+      "caption": "So we can know the rules, and still lose track of the future?",
+      "t0": 0.4,
+      "d": 3.0874,
+      "sents": [
+       [
+        0.1,
+        3.5714287,
+        "So we can know the rules, and still lose track of the future?"
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "Exactly. That's what makes chaos so fascinating.",
+      "caption": "Exactly. That's what makes chaos so fascinating.",
+      "t0": 3.8274,
+      "d": 2.9299,
+      "sents": [
+       [
+        0.1,
+        1.1262376,
+        "Exactly."
+       ],
+       [
+        1.1762376,
+        2.3019802,
+        "That's what makes chaos so fascinating."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "Try the experiment yourself in the Chaos Lab. Change the angle, and find out how long you can predict the future. The link is in the description.",
+      "caption": "Try the experiment yourself in the Chaos Lab. Change the angle, and find out how long you can predict the future. The link is in the description.",
+      "t0": 7.1773,
+      "d": 7.4112,
+      "sents": [
+       [
+        0.1,
+        6.1138614,
+        "Try the experiment yourself in the Chaos Lab. Change the angle, and find out how long you can predict the future."
+       ],
+       [
+        6.1638614,
+        1.8069307,
+        "The link is in the description."
+       ]
+      ]
+     },
+     {
+      "spk": "byte",
+      "spoken": "Every episode, we take something familiar, challenge an assumption, and run a real experiment. If you're curious about how the world works, join Byte and Logic.",
+      "caption": "Every episode, we take something familiar, challenge an assumption and run a real experiment. If you're curious about how the world works, join Byte and Logic.",
+      "t0": 14.9286,
+      "d": 9.5617,
+      "sents": [
+       [
+        0.1,
+        6.0714288,
+        "Every episode, we take something familiar, challenge an assumption, and run a real experiment."
+       ],
+       [
+        6.1214288,
+        4.0000001,
+        "If you're curious about how the world works, join Byte and Logic."
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "cues": [
+   {
+    "a": 1.3,
+    "b": 5.124,
+    "text": "These two pendulums obey exactly the same laws of physics."
+   },
+   {
+    "a": 5.074,
+    "b": 6.262,
+    "text": "Same gravity."
+   },
+   {
+    "a": 6.262,
+    "b": 7.426,
+    "text": "Same mass."
+   },
+   {
+    "a": 7.426,
+    "b": 8.49,
+    "text": "Same length."
+   },
+   {
+    "a": 8.417,
+    "b": 12.179,
+    "text": "We changed just one starting angle\u2026 by a thousandth of a degree."
+   },
+   {
+    "a": 12.083,
+    "b": 13.383,
+    "text": "Watch what happens."
+   },
+   {
+    "a": 24.16,
+    "b": 27.674,
+    "text": "A double pendulum is just a pendulum hanging from another pendulum."
+   },
+   {
+    "a": 27.576,
+    "b": 29.309,
+    "text": "Ours is a simulation."
+   },
+   {
+    "a": 29.259,
+    "b": 30.942,
+    "text": "Two 1 kg weights."
+   },
+   {
+    "a": 30.942,
+    "b": 32.427,
+    "text": "Two 1 m rods."
+   },
+   {
+    "a": 32.427,
+    "b": 33.615,
+    "text": "Earth's gravity."
+   },
+   {
+    "a": 33.615,
+    "b": 37.006,
+    "text": "No friction, no air, and no randomness anywhere."
+   },
+   {
+    "a": 36.944,
+    "b": 39.444,
+    "text": "Its motion follows exact equations."
+   },
+   {
+    "a": 39.394,
+    "b": 43.527,
+    "text": "Give them a starting position, and they decide everything that happens next."
+   },
+   {
+    "a": 43.385,
+    "b": 46.73,
+    "text": "So if I know exactly how it starts, I know how it ends?"
+   },
+   {
+    "a": 46.53,
+    "b": 47.867,
+    "text": "That's the idea."
+   },
+   {
+    "a": 47.817,
+    "b": 48.906,
+    "text": "Let's test it."
+   },
+   {
+    "a": 49.602,
+    "b": 52.572,
+    "text": "Two identical pendulums, released from rest."
+   },
+   {
+    "a": 52.522,
+    "b": 55.419,
+    "text": "The top rod starts at 120 degrees."
+   },
+   {
+    "a": 55.362,
+    "b": 58.679,
+    "text": "Pendulum B starts 0.001 degrees further round."
+   },
+   {
+    "a": 58.629,
+    "b": 62.28,
+    "text": "At the tip, that's a gap of 0.017 millimetres."
+   },
+   {
+    "a": 62.209,
+    "b": 63.472,
+    "text": "So what happens?"
+   },
+   {
+    "a": 63.422,
+    "b": 68.003,
+    "text": "Do they stay together, drift apart slowly, or end up doing completely different"
+   },
+   {
+    "a": 68.003,
+    "b": 68.409,
+    "text": "things?"
+   },
+   {
+    "a": 68.271,
+    "b": 71.211,
+    "text": "Surely a difference that small can't matter much."
+   },
+   {
+    "a": 75.907,
+    "b": 78.593,
+    "text": "For the first few seconds, they move as one."
+   },
+   {
+    "a": 78.543,
+    "b": 81.129,
+    "text": "Pendulum B's ghost sits right on top of A."
+   },
+   {
+    "a": 81.457,
+    "b": 85.145,
+    "text": "Just after 6 seconds, the tips are 1 centimetre apart."
+   },
+   {
+    "a": 85.039,
+    "b": 87.997,
+    "text": "At 8.8 seconds, 10 centimetres."
+   },
+   {
+    "a": 87.975,
+    "b": 90.475,
+    "text": "They even drifted back together for a moment."
+   },
+   {
+    "a": 90.425,
+    "b": 94.67,
+    "text": "Then, at around 11.5 seconds, they really split."
+   },
+   {
+    "a": 94.67,
+    "b": 96.192,
+    "text": "More than a metre apart."
+   },
+   {
+    "a": 96.124,
+    "b": 98.55,
+    "text": "Nothing changed in the laws of physics."
+   },
+   {
+    "a": 98.5,
+    "b": 102.997,
+    "text": "That tiny difference at the start simply grew, until the two pendulums were doing"
+   },
+   {
+    "a": 102.997,
+    "b": 104.552,
+    "text": "completely different things."
+   },
+   {
+    "a": 105.368,
+    "b": 106.392,
+    "text": "Hang on."
+   },
+   {
+    "a": 106.342,
+    "b": 108.889,
+    "text": "Couldn't that just be the computer rounding numbers?"
+   },
+   {
+    "a": 108.741,
+    "b": 109.706,
+    "text": "We checked."
+   },
+   {
+    "a": 109.656,
+    "b": 114.342,
+    "text": "Eight different solver settings, from coarse to extremely precise, all agree on when"
+   },
+   {
+    "a": 114.342,
+    "b": 116.909,
+    "text": "they separate, to within 1/10,000 of a second."
+   },
+   {
+    "a": 116.843,
+    "b": 120.122,
+    "text": "Rounding errors only catch up after 17 seconds."
+   },
+   {
+    "a": 120.072,
+    "b": 122.114,
+    "text": "Long after the pendulums have parted."
+   },
+   {
+    "a": 123.038,
+    "b": 125.228,
+    "text": "Here it is again, at quarter speed."
+   },
+   {
+    "a": 125.13,
+    "b": 127.877,
+    "text": "The difference was there from the very first moment."
+   },
+   {
+    "a": 127.827,
+    "b": 129.622,
+    "text": "It was just too small to see."
+   },
+   {
+    "a": 129.582,
+    "b": 133.641,
+    "text": "On this graph, each gridline is 10 times bigger than the one below."
+   },
+   {
+    "a": 133.591,
+    "b": 135.757,
+    "text": "The gap climbs in a rough straight line."
+   },
+   {
+    "a": 135.757,
+    "b": 137.539,
+    "text": "That's exponential growth."
+   },
+   {
+    "a": 137.539,
+    "b": 140.856,
+    "text": "On average, it doubles every 0.7 seconds."
+   },
+   {
+    "a": 141.56,
+    "b": 145.202,
+    "text": "So how small does the difference have to be before it stops mattering?"
+   },
+   {
+    "a": 145.08,
+    "b": 149.466,
+    "text": "We tried starting differences from 1 degree, all the way down to a millionth of a"
+   },
+   {
+    "a": 149.466,
+    "b": 149.845,
+    "text": "degree."
+   },
+   {
+    "a": 149.795,
+    "b": 151.416,
+    "text": "Plus one exact copy."
+   },
+   {
+    "a": 151.363,
+    "b": 153.64,
+    "text": "The exact copy never separates."
+   },
+   {
+    "a": 153.59,
+    "b": 154.914,
+    "text": "Not even slightly."
+   },
+   {
+    "a": 154.914,
+    "b": 156.981,
+    "text": "Same start, same future."
+   },
+   {
+    "a": 156.981,
+    "b": 158.887,
+    "text": "That's what deterministic means."
+   },
+   {
+    "a": 158.829,
+    "b": 160.846,
+    "text": "Everything else separates eventually."
+   },
+   {
+    "a": 160.796,
+    "b": 164.001,
+    "text": "A millionth of a degree held out for 16 seconds."
+   },
+   {
+    "a": 163.949,
+    "b": 169.449,
+    "text": "Each time we made the starting error 10 times smaller, we gained only about 2\u2153"
+   },
+   {
+    "a": 169.449,
+    "b": 170.013,
+    "text": "seconds."
+   },
+   {
+    "a": 170.992,
+    "b": 175.026,
+    "text": "Now, in the real world, nobody knows a starting angle perfectly."
+   },
+   {
+    "a": 174.96,
+    "b": 178.054,
+    "text": "So instead of one pendulum, we released 500."
+   },
+   {
+    "a": 178.004,
+    "b": 181.495,
+    "text": "Their starting angles differ by just a few thousandths of a degree."
+   },
+   {
+    "a": 181.461,
+    "b": 184.394,
+    "text": "For six seconds, they look like a single pendulum."
+   },
+   {
+    "a": 184.283,
+    "b": 185.62,
+    "text": "Then they come apart."
+   },
+   {
+    "a": 185.57,
+    "b": 187.897,
+    "text": "Every one follows the same equations."
+   },
+   {
+    "a": 187.897,
+    "b": 191.461,
+    "text": "But their futures spread out across the space the pendulum can reach."
+   },
+   {
+    "a": 197.283,
+    "b": 199.771,
+    "text": "So is every double pendulum chaotic?"
+   },
+   {
+    "a": 199.58,
+    "b": 200.396,
+    "text": "No."
+   },
+   {
+    "a": 200.346,
+    "b": 205.136,
+    "text": "Release one gently, from 10 degrees, and give it the same 0.001-degree nudge."
+   },
+   {
+    "a": 205.089,
+    "b": 209.929,
+    "text": "After a full minute, the tips are still less than 0.03 millimetres apart."
+   },
+   {
+    "a": 209.826,
+    "b": 213.687,
+    "text": "A single pendulum drifts too, but slowly, and steadily."
+   },
+   {
+    "a": 213.637,
+    "b": 216.942,
+    "text": "Chaos needs enough energy, and the right configuration."
+   },
+   {
+    "a": 217.788,
+    "b": 220.053,
+    "text": "So, can we predict chaos?"
+   },
+   {
+    "a": 220.003,
+    "b": 223.679,
+    "text": "The real question is: how accurately, and for how long?"
+   },
+   {
+    "a": 223.619,
+    "b": 228.0,
+    "text": "Say a prediction is useful while it stays within 10 centimetres of the real thing."
+   },
+   {
+    "a": 227.95,
+    "b": 229.076,
+    "text": "That's this ring."
+   },
+   {
+    "a": 229.038,
+    "b": 234.546,
+    "text": "Start 0.001 degrees off, and the prediction leaves the ring after 8.8 seconds."
+   },
+   {
+    "a": 234.439,
+    "b": 237.458,
+    "text": "A better measurement buys time, but not much."
+   },
+   {
+    "a": 237.408,
+    "b": 240.762,
+    "text": "A thousand times more precision adds about 7 seconds."
+   },
+   {
+    "a": 240.762,
+    "b": 244.166,
+    "text": "And if you ask for more accuracy, the horizon gets shorter."
+   },
+   {
+    "a": 245.085,
+    "b": 248.303,
+    "text": "And different starting positions behave very differently."
+   },
+   {
+    "a": 248.253,
+    "b": 250.481,
+    "text": "So we mapped 65,536 of them."
+   },
+   {
+    "a": 250.438,
+    "b": 252.282,
+    "text": "Each pixel is one start."
+   },
+   {
+    "a": 252.232,
+    "b": 254.794,
+    "text": "Bright means tiny differences grew fast."
+   },
+   {
+    "a": 254.794,
+    "b": 258.754,
+    "text": "Dark means they stayed small, at least for the 20 seconds we watched."
+   },
+   {
+    "a": 258.688,
+    "b": 261.287,
+    "text": "Gentle starts sit in the dark, calm middle."
+   },
+   {
+    "a": 261.237,
+    "b": 265.989,
+    "text": "Our hero starts out here, outside the calm island, where tiny differences grow."
+   },
+   {
+    "a": 267.122,
+    "b": 271.87,
+    "text": "This sensitivity is part of why some systems are hard to forecast far ahead, even"
+   },
+   {
+    "a": 271.87,
+    "b": 273.805,
+    "text": "when we understand their physics."
+   },
+   {
+    "a": 273.699,
+    "b": 279.338,
+    "text": "In 1963, the meteorologist Edward Lorenz found the same behaviour in a tiny model of"
+   },
+   {
+    "a": 279.338,
+    "b": 280.345,
+    "text": "the atmosphere."
+   },
+   {
+    "a": 280.295,
+    "b": 282.683,
+    "text": "That's where the butterfly effect gets its name."
+   },
+   {
+    "a": 282.643,
+    "b": 285.539,
+    "text": "Real weather is far more complicated than a pendulum."
+   },
+   {
+    "a": 285.489,
+    "b": 288.781,
+    "text": "So this experiment can't tell you how long forecasts last."
+   },
+   {
+    "a": 288.781,
+    "b": 290.291,
+    "text": "It shows the mechanism."
+   },
+   {
+    "a": 290.291,
+    "b": 292.457,
+    "text": "Small uncertainties, growing."
+   },
+   {
+    "a": 294.485,
+    "b": 296.836,
+    "text": "Chaos isn't the absence of rules."
+   },
+   {
+    "a": 296.786,
+    "b": 301.213,
+    "text": "It's what can happen when precise rules make the future exquisitely sensitive to the"
+   },
+   {
+    "a": 301.213,
+    "b": 301.477,
+    "text": "past."
+   },
+   {
+    "a": 305.886,
+    "b": 309.458,
+    "text": "So we can know the rules, and still lose track of the future?"
+   },
+   {
+    "a": 309.314,
+    "b": 310.44,
+    "text": "Exactly."
+   },
+   {
+    "a": 310.39,
+    "b": 312.692,
+    "text": "That's what makes chaos so fascinating."
+   },
+   {
+    "a": 312.563,
+    "b": 316.681,
+    "text": "Try the experiment yourself in the Chaos Lab. Change the angle, and find out how"
+   },
+   {
+    "a": 316.681,
+    "b": 319.975,
+    "text": "long you can predict the future. The link is in the description."
+   },
+   {
+    "a": 320.415,
+    "b": 325.76,
+    "text": "Every episode, we take something familiar, challenge an assumption and run a real"
+   },
+   {
+    "a": 325.76,
+    "b": 326.486,
+    "text": "experiment."
+   },
+   {
+    "a": 326.436,
+    "b": 330.436,
+    "text": "If you're curious about how the world works, join Byte and Logic."
+   }
+  ]
+ },
+ "short1": {
+  "name": "short1",
+  "fps": 60,
+  "total": 29.0932,
+  "scenes": [
+   {
+    "id": "s1hook",
+    "start": 0.0,
+    "dur": 10.5824,
+    "lines": [
+     {
+      "spk": "logic",
+      "spoken": "We changed this pendulum's starting angle by just zero point zero zero one degrees.",
+      "caption": "We changed this pendulum's starting angle by just 0.001 degrees.",
+      "t0": 0.2,
+      "d": 4.4334,
+      "sents": [
+       [
+        0.1,
+        4.950495,
+        "We changed this pendulum's starting angle by just zero point zero zero one degrees."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "Same mass. Same rods. Same gravity.",
+      "caption": "Same mass. Same rods. Same gravity.",
+      "t0": 5.0534,
+      "d": 3.0501,
+      "sents": [
+       [
+        0.1,
+        1.2128712,
+        "Same mass."
+       ],
+       [
+        1.2628712,
+        1.1757425,
+        "Same rods."
+       ],
+       [
+        2.4386138,
+        1.1881188,
+        "Same gravity."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "Three. Two. One.",
+      "caption": "3. 2. 1.",
+      "t0": 8.5235,
+      "d": 1.8088,
+      "sents": [
+       [
+        0.1,
+        0.8787128,
+        "Three."
+       ],
+       [
+        0.9287128,
+        0.7425742,
+        "Two."
+       ],
+       [
+        1.6712871,
+        0.730198,
+        "One."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s1run",
+    "start": 10.5824,
+    "dur": 13.6,
+    "lines": [
+     {
+      "spk": "logic",
+      "spoken": "For six seconds, nothing.",
+      "caption": "For six seconds, nothing.",
+      "t0": 1.2,
+      "d": 1.5177,
+      "sents": [
+       [
+        0.1,
+        2.0544554,
+        "For six seconds, nothing."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "Then...",
+      "caption": "Then\u2026",
+      "t0": 7.6,
+      "d": 0.3157,
+      "sents": [
+       [
+        0.1,
+        1.1262376,
+        "Then..."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s1end",
+    "start": 24.1824,
+    "dur": 4.9108,
+    "lines": [
+     {
+      "spk": "logic",
+      "spoken": "Same physics. Different futures.",
+      "caption": "Same physics. Different futures.",
+      "t0": 0.2,
+      "d": 2.1108,
+      "sents": [
+       [
+        0.1,
+        1.3613861,
+        "Same physics."
+       ],
+       [
+        1.4113861,
+        1.2747524,
+        "Different futures."
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "cues": [
+   {
+    "a": 0.3,
+    "b": 5.25,
+    "text": "We changed this pendulum's starting angle by just 0.001 degrees."
+   },
+   {
+    "a": 5.153,
+    "b": 6.366,
+    "text": "Same mass."
+   },
+   {
+    "a": 6.316,
+    "b": 7.492,
+    "text": "Same rods."
+   },
+   {
+    "a": 7.492,
+    "b": 8.68,
+    "text": "Same gravity."
+   },
+   {
+    "a": 8.623,
+    "b": 9.502,
+    "text": "3."
+   },
+   {
+    "a": 9.452,
+    "b": 10.195,
+    "text": "2."
+   },
+   {
+    "a": 10.195,
+    "b": 10.925,
+    "text": "1."
+   },
+   {
+    "a": 11.882,
+    "b": 13.937,
+    "text": "For six seconds, nothing."
+   },
+   {
+    "a": 18.282,
+    "b": 19.409,
+    "text": "Then\u2026"
+   },
+   {
+    "a": 24.482,
+    "b": 25.844,
+    "text": "Same physics."
+   },
+   {
+    "a": 25.794,
+    "b": 27.069,
+    "text": "Different futures."
+   }
+  ]
+ },
+ "short2": {
+  "name": "short2",
+  "fps": 60,
+  "total": 36.2689,
+  "scenes": [
+   {
+    "id": "s2hook",
+    "start": 0.0,
+    "dur": 11.545,
+    "lines": [
+     {
+      "spk": "logic",
+      "spoken": "These pendulums started almost exactly the same.",
+      "caption": "These pendulums started almost exactly the same.",
+      "t0": 0.2,
+      "d": 2.3962,
+      "sents": [
+       [
+        0.1,
+        2.9084158,
+        "These pendulums started almost exactly the same."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "Not one pendulum. A hundred. Their starts differ by a few thousandths of a degree.",
+      "caption": "Not one pendulum. 100. Their starts differ by a few thousandths of a degree.",
+      "t0": 3.0162,
+      "d": 4.5238,
+      "sents": [
+       [
+        0.1,
+        1.3118812,
+        "Not one pendulum."
+       ],
+       [
+        1.3618812,
+        0.8910891,
+        "A hundred."
+       ],
+       [
+        2.2529703,
+        2.8465346,
+        "Their starts differ by a few thousandths of a degree."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "Same equations. No randomness. Watch.",
+      "caption": "Same equations. No randomness. Watch.",
+      "t0": 7.96,
+      "d": 2.985,
+      "sents": [
+       [
+        0.1,
+        1.4232673,
+        "Same equations."
+       ],
+       [
+        1.4732673,
+        1.2623762,
+        "No randomness."
+       ],
+       [
+        2.7356435,
+        0.8292079,
+        "Watch."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s2run",
+    "start": 11.545,
+    "dur": 14.5,
+    "lines": []
+   },
+   {
+    "id": "s2end",
+    "start": 26.045,
+    "dur": 10.2239,
+    "lines": [
+     {
+      "spk": "logic",
+      "spoken": "Twelve seconds later, they're everywhere. This is why tiny uncertainties can matter.",
+      "caption": "12 seconds later, they're everywhere. This is why tiny uncertainties can matter.",
+      "t0": 0.2,
+      "d": 4.5239,
+      "sents": [
+       [
+        0.1,
+        2.4381188,
+        "Twelve seconds later, they're everywhere."
+       ],
+       [
+        2.4881188,
+        2.6113861,
+        "This is why tiny uncertainties can matter."
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "cues": [
+   {
+    "a": 0.3,
+    "b": 3.208,
+    "text": "These pendulums started almost exactly the same."
+   },
+   {
+    "a": 3.116,
+    "b": 4.428,
+    "text": "Not one pendulum."
+   },
+   {
+    "a": 4.378,
+    "b": 5.269,
+    "text": "100."
+   },
+   {
+    "a": 5.269,
+    "b": 8.116,
+    "text": "Their starts differ by a few thousandths of a degree."
+   },
+   {
+    "a": 8.06,
+    "b": 9.483,
+    "text": "Same equations."
+   },
+   {
+    "a": 9.433,
+    "b": 10.696,
+    "text": "No randomness."
+   },
+   {
+    "a": 10.696,
+    "b": 11.525,
+    "text": "Watch."
+   },
+   {
+    "a": 26.345,
+    "b": 28.783,
+    "text": "12 seconds later, they're everywhere."
+   },
+   {
+    "a": 28.733,
+    "b": 31.345,
+    "text": "This is why tiny uncertainties can matter."
+   }
+  ]
+ },
+ "short3": {
+  "name": "short3",
+  "fps": 60,
+  "total": 46.1259,
+  "scenes": [
+   {
+    "id": "s3hook",
+    "start": 0.0,
+    "dur": 4.7047,
+    "lines": [
+     {
+      "spk": "byte",
+      "spoken": "If physics follows rules, why can't we always predict what happens next?",
+      "caption": "If physics follows rules, why can't we always predict what happens next?",
+      "t0": 0.2,
+      "d": 4.0047,
+      "sents": [
+       [
+        0.1,
+        4.5000002,
+        "If physics follows rules, why can't we always predict what happens next?"
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s3simple",
+    "start": 4.7047,
+    "dur": 8.0563,
+    "lines": [
+     {
+      "spk": "logic",
+      "spoken": "A simple pendulum is easy. Nudge its start, and the prediction stays close for a whole minute.",
+      "caption": "A simple pendulum is easy. Nudge its start, and the prediction stays close for a whole minute.",
+      "t0": 0.3,
+      "d": 5.1563,
+      "sents": [
+       [
+        0.1,
+        2.1039604,
+        "A simple pendulum is easy."
+       ],
+       [
+        2.1539604,
+        3.5891089,
+        "Nudge its start, and the prediction stays close for a whole minute."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s3double",
+    "start": 12.761,
+    "dur": 8.82,
+    "lines": [
+     {
+      "spk": "logic",
+      "spoken": "Hang a second pendulum on the first, and nudge it by a thousandth of a degree.",
+      "caption": "Hang a second pendulum on the first, and nudge it by 0.001 degrees.",
+      "t0": 0.3,
+      "d": 3.6711,
+      "sents": [
+       [
+        0.1,
+        4.1831683,
+        "Hang a second pendulum on the first, and nudge it by a thousandth of a degree."
+       ]
+      ]
+     },
+     {
+      "spk": "logic",
+      "spoken": "Our prediction is useful while it stays inside this ten-centimetre ring.",
+      "caption": "Our prediction is useful while it stays inside this 10-centimetre ring.",
+      "t0": 4.3911,
+      "d": 3.3606,
+      "sents": [
+       [
+        0.1,
+        3.8613861,
+        "Our prediction is useful while it stays inside this ten-centimetre ring."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s3gone",
+    "start": 21.581,
+    "dur": 4.8552,
+    "lines": [
+     {
+      "spk": "logic",
+      "spoken": "Eight point eight seconds. Gone.",
+      "caption": "8.8 seconds. Gone.",
+      "t0": 0.5,
+      "d": 1.9552,
+      "sents": [
+       [
+        0.1,
+        1.6460396,
+        "Eight point eight seconds."
+       ],
+       [
+        1.6960396,
+        0.8292079,
+        "Gone."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s3better",
+    "start": 26.4362,
+    "dur": 6.1337,
+    "lines": [
+     {
+      "spk": "logic",
+      "spoken": "Measure a thousand times better, and you buy about seven more seconds.",
+      "caption": "Measure 1,000 times better, and you buy about 7 more seconds.",
+      "t0": 0.3,
+      "d": 3.4337,
+      "sents": [
+       [
+        0.1,
+        3.960396,
+        "Measure a thousand times better, and you buy about seven more seconds."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s3weather",
+    "start": 32.5699,
+    "dur": 7.7561,
+    "lines": [
+     {
+      "spk": "logic",
+      "spoken": "Weather has the same problem, on a much bigger scale. Tiny errors in today's measurements grow.",
+      "caption": "Weather has the same problem, on a much bigger scale. Tiny errors in today's measurements grow.",
+      "t0": 0.3,
+      "d": 4.8561,
+      "sents": [
+       [
+        0.1,
+        2.9455445,
+        "Weather has the same problem, on a much bigger scale."
+       ],
+       [
+        2.9955445,
+        2.4009901,
+        "Tiny errors in today's measurements grow."
+       ]
+      ]
+     }
+    ]
+   },
+   {
+    "id": "s3end",
+    "start": 40.326,
+    "dur": 5.7999,
+    "lines": [
+     {
+      "spk": "logic",
+      "spoken": "Knowing the rules doesn't always mean knowing the future.",
+      "caption": "Knowing the rules doesn't always mean knowing the future.",
+      "t0": 0.3,
+      "d": 2.4999,
+      "sents": [
+       [
+        0.1,
+        3.0321782,
+        "Knowing the rules doesn't always mean knowing the future."
+       ]
+      ]
+     }
+    ]
+   }
+  ],
+  "cues": [
+   {
+    "a": 0.3,
+    "b": 4.8,
+    "text": "If physics follows rules, why can't we always predict what happens next?"
+   },
+   {
+    "a": 5.105,
+    "b": 7.209,
+    "text": "A simple pendulum is easy."
+   },
+   {
+    "a": 7.159,
+    "b": 10.748,
+    "text": "Nudge its start, and the prediction stays close for a whole minute."
+   },
+   {
+    "a": 13.161,
+    "b": 17.344,
+    "text": "Hang a second pendulum on the first, and nudge it by 0.001 degrees."
+   },
+   {
+    "a": 17.252,
+    "b": 21.113,
+    "text": "Our prediction is useful while it stays inside this 10-centimetre ring."
+   },
+   {
+    "a": 22.181,
+    "b": 23.827,
+    "text": "8.8 seconds."
+   },
+   {
+    "a": 23.777,
+    "b": 24.606,
+    "text": "Gone."
+   },
+   {
+    "a": 26.836,
+    "b": 30.797,
+    "text": "Measure 1,000 times better, and you buy about 7 more seconds."
+   },
+   {
+    "a": 32.97,
+    "b": 35.915,
+    "text": "Weather has the same problem, on a much bigger scale."
+   },
+   {
+    "a": 35.865,
+    "b": 38.266,
+    "text": "Tiny errors in today's measurements grow."
+   },
+   {
+    "a": 40.726,
+    "b": 43.758,
+    "text": "Knowing the rules doesn't always mean knowing the future."
+   }
+  ]
+ }
+}

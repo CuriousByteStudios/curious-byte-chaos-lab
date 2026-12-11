@@ -1,0 +1,47 @@
+[
+{
+"t": 4.705,
+"type": "whoosh",
+"gain": 0.35
+},
+{
+"t": 12.761,
+"type": "whoosh",
+"gain": 0.35
+},
+{
+"t": 12.761,
+"type": "pulse",
+"gain": 0.8
+},
+{
+"t": 21.581,
+"type": "whoosh",
+"gain": 0.35
+},
+{
+"t": 21.581,
+"type": "alarm",
+"gain": 0.9
+},
+{
+"t": 26.436,
+"type": "whoosh",
+"gain": 0.35
+},
+{
+"t": 32.57,
+"type": "whoosh",
+"gain": 0.35
+},
+{
+"t": 40.326,
+"type": "whoosh",
+"gain": 0.35
+},
+{
+"t": 40.626,
+"type": "swell",
+"gain": 0.7
+}
+]

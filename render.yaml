@@ -1,0 +1,30 @@
+# Render Blueprint — Curious Byte Chaos Lab (free static site).
+# Same pattern as the existing Curious Byte Intelligence Lab blueprint (Render blueprint spec: static sites = "type: web" + "runtime: static").
+# Only app/ is deployed. The simulation engine, datasets and production files are never deployed.
+# No environment variables — the site has no backend, needs no API key and makes no network calls beyond its own files.
+services:
+  - type: web
+    runtime: static
+    name: curious-byte-chaos-lab
+    repo: https://github.com/CuriousByteStudios/curious-byte-chaos-lab
+    branch: main
+    rootDir: app
+    buildCommand: echo "Static files only - no build step"
+    staticPublishPath: ./
+    autoDeployTrigger: commit
+    headers:
+      - path: /*
+        name: Content-Security-Policy
+        value: "default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'"
+      - path: /*
+        name: X-Content-Type-Options
+        value: nosniff
+      - path: /*
+        name: Referrer-Policy
+        value: strict-origin-when-cross-origin
+      - path: /*
+        name: X-Frame-Options
+        value: SAMEORIGIN
+      - path: /data/*
+        name: Cache-Control
+        value: public, max-age=3600

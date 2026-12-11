@@ -1,0 +1,26 @@
+{
+ "integrator": "fixed-step RK4, h = 1/1200 s",
+ "reference": "SciPy DOP853 rtol 1e-12 atol 1e-14",
+ "max_endpoint_error_m_t_le_8s": 8.978787851044318e-7,
+ "endpoint_error_m_at": {
+  "2": 4.977222232718056e-7,
+  "4": 7.546703188589587e-8,
+  "6": 5.456627220591647e-7,
+  "8": 2.287261876647382e-7,
+  "10": 2.6601329175075713e-7,
+  "12": 0.000007850755486564802,
+  "15": 0.00003795553688925288,
+  "20": 0.01124838250926884
+ },
+ "crossing_10cm_s": {
+  "browser": 8.823818640420678,
+  "python": 8.8237
+ },
+ "crossing_50cm_s": {
+  "browser": 11.408574789305902,
+  "python": 11.4086
+ },
+ "energy_drift_J_30s": 1.4913657864212837e-8,
+ "failures": 0,
+ "note": "Independent implementations agree closely over the validated interval; they are not expected to agree indefinitely for a chaotic trajectory."
+}

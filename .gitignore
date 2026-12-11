@@ -1,0 +1,11 @@
+datasets/hires/
+__pycache__/
+*.pyc
+node_modules/
+production/renders/
+production/frames/
+production/narration/
+.DS_Store
+production/final/
+production/audio/
+production/stills/

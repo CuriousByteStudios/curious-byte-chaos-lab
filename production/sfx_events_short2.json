@@ -1,0 +1,27 @@
+[
+{
+"t": 4.016,
+"type": "shimmer",
+"gain": 0.7
+},
+{
+"t": 11.545,
+"type": "whoosh",
+"gain": 0.35
+},
+{
+"t": 11.545,
+"type": "pulse",
+"gain": 0.9
+},
+{
+"t": 26.045,
+"type": "whoosh",
+"gain": 0.35
+},
+{
+"t": 30.645,
+"type": "swell",
+"gain": 0.7
+}
+]

@@ -1,0 +1,60 @@
+{
+ "project": "Curious Byte - Can We Predict Chaos?",
+ "engine_version": "1.0.0",
+ "python": "3.9.6",
+ "numpy": "2.0.2",
+ "scipy": "1.13.1",
+ "units": {
+  "length": "m",
+  "mass": "kg",
+  "time": "s",
+  "angle_input": "deg",
+  "angle_internal": "rad",
+  "energy": "J"
+ },
+ "params": {
+  "m1": 1.0,
+  "m2": 1.0,
+  "L1": 1.0,
+  "L2": 1.0,
+  "g": 9.81
+ },
+ "hero": {
+  "theta1_deg": 120.0,
+  "theta2_deg": -10.0,
+  "omega1": 0.0,
+  "omega2": 0.0,
+  "delta_deg": 0.001
+ },
+ "hero_duration_s": 60.0,
+ "hero_sample_dt_s": 0.004166666666666667,
+ "reference_solver": {
+  "method": "DOP853",
+  "rtol": 1e-10,
+  "atol": 1e-12
+ },
+ "tight_solver": {
+  "method": "DOP853",
+  "rtol": 1e-12,
+  "atol": 1e-14
+ },
+ "thresholds_m": [
+  0.01,
+  0.1,
+  0.5,
+  1.0
+ ],
+ "prediction_tolerance_m": 0.1,
+ "random_seed": 20261210,
+ "conventions": [
+  "Angles measured from the downward vertical, counter-clockwise positive.",
+  "Pivot at origin, y axis up.",
+  "Endpoint = outer (second) bob.",
+  "State vector [theta1, omega1, theta2, omega2]."
+ ],
+ "limitations": [
+  "Idealized model: point masses, massless rigid rods, no friction or air drag.",
+  "Chaotic trajectories cannot be computed indefinitely; every result states its validated interval.",
+  "Sensitivity metrics are finite-time estimates for the stated duration, not universal classifications."
+ ]
+}

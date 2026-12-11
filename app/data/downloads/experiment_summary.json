@@ -1,0 +1,665 @@
+{
+ "config": {
+  "project": "Curious Byte - Can We Predict Chaos?",
+  "engine_version": "1.0.0",
+  "python": "3.9.6",
+  "numpy": "2.0.2",
+  "scipy": "1.13.1",
+  "units": {
+   "length": "m",
+   "mass": "kg",
+   "time": "s",
+   "angle_input": "deg",
+   "angle_internal": "rad",
+   "energy": "J"
+  },
+  "params": {
+   "m1": 1.0,
+   "m2": 1.0,
+   "L1": 1.0,
+   "L2": 1.0,
+   "g": 9.81
+  },
+  "hero": {
+   "theta1_deg": 120.0,
+   "theta2_deg": -10.0,
+   "omega1": 0.0,
+   "omega2": 0.0,
+   "delta_deg": 0.001
+  },
+  "hero_duration_s": 60.0,
+  "hero_sample_dt_s": 0.004166666666666667,
+  "reference_solver": {
+   "method": "DOP853",
+   "rtol": 1e-10,
+   "atol": 1e-12
+  },
+  "tight_solver": {
+   "method": "DOP853",
+   "rtol": 1e-12,
+   "atol": 1e-14
+  },
+  "thresholds_m": [
+   0.01,
+   0.1,
+   0.5,
+   1.0
+  ],
+  "prediction_tolerance_m": 0.1,
+  "random_seed": 20261210,
+  "conventions": [
+   "Angles measured from the downward vertical, counter-clockwise positive.",
+   "Pivot at origin, y axis up.",
+   "Endpoint = outer (second) bob.",
+   "State vector [theta1, omega1, theta2, omega2]."
+  ],
+  "limitations": [
+   "Idealized model: point masses, massless rigid rods, no friction or air drag.",
+   "Chaotic trajectories cannot be computed indefinitely; every result states its validated interval.",
+   "Sensitivity metrics are finite-time estimates for the stated duration, not universal classifications."
+  ]
+ },
+ "A_hero": {
+  "description": "Two pendulums; only theta1 differs, by +0.001 deg.",
+  "initial_A": [
+   2.0943951023931953,
+   0.0,
+   -0.17453292519943295,
+   0.0
+  ],
+  "initial_B": [
+   2.0944125556857154,
+   0.0,
+   -0.17453292519943295,
+   0.0
+  ],
+  "delta_theta1_deg": 0.001,
+  "delta_theta1_rad": 1.7453292519943296e-05,
+  "initial_endpoint_separation_m": 1.745329251983564e-05,
+  "threshold_crossings_s": {
+   "1cm": 6.3826,
+   "10cm": 8.8237,
+   "50cm": 11.4086,
+   "100cm": 11.6545
+  },
+  "threshold_crossings_ref_solver_s": {
+   "1cm": 6.3826,
+   "10cm": 8.8237,
+   "50cm": 11.4086,
+   "100cm": 11.6545
+  },
+  "visibly_different_definition": "outer-bob separation first exceeds 0.10 m (noticeable) / 0.50 m (clearly different)",
+  "noticeable_s": 8.8237,
+  "clearly_different_s": 11.4086,
+  "max_separation_m": 2.5369,
+  "max_separation_at_s": 13.9667,
+  "separation_at": {
+   "1": 2.1e-05,
+   "2": 1.6e-05,
+   "3": 0.00028,
+   "4": 0.000171,
+   "5": 0.00028,
+   "6": 0.002889,
+   "7": 0.01,
+   "8": 0.036636,
+   "9": 0.097506,
+   "10": 0.038331,
+   "12": 1.118782,
+   "15": 2.075113,
+   "20": 0.998016,
+   "30": 0.766071
+  },
+  "numerical_validated_until_s": 17.175,
+  "numerical_check": "DOP853 rtol=1e-12/atol=1e-14 compared with rtol=1e-10/atol=1e-12; interval ends when solver-to-solver error exceeds 1 mm or 1% of the measured separation.",
+  "energy_A_J": 0.1490359429502366,
+  "energy_B_J": 0.14933249765212864
+ },
+ "B_sweep": [
+  {
+   "delta_deg": 0.0,
+   "delta_rad": 0.0,
+   "t_1cm_s": null,
+   "t_1cm_ref_s": null,
+   "t_1cm_converged": true,
+   "t_10cm_s": null,
+   "t_10cm_ref_s": null,
+   "t_10cm_converged": true,
+   "t_50cm_s": null,
+   "t_50cm_ref_s": null,
+   "t_50cm_converged": true,
+   "t_100cm_s": null,
+   "t_100cm_ref_s": null,
+   "t_100cm_converged": true,
+   "max_sep_first_20s_m": 0.0,
+   "shrinks_after_1cm": false
+  },
+  {
+   "delta_deg": 1e-06,
+   "delta_rad": 1.7453292519943295e-08,
+   "t_1cm_s": 14.722,
+   "t_1cm_ref_s": 14.722,
+   "t_1cm_converged": true,
+   "t_10cm_s": 16.157,
+   "t_10cm_ref_s": 16.157,
+   "t_10cm_converged": true,
+   "t_50cm_s": 17.995,
+   "t_50cm_ref_s": 17.995,
+   "t_50cm_converged": true,
+   "t_100cm_s": 19.061,
+   "t_100cm_ref_s": 19.062,
+   "t_100cm_converged": true,
+   "max_sep_first_20s_m": 2.46604,
+   "shrinks_after_1cm": true
+  },
+  {
+   "delta_deg": 1e-05,
+   "delta_rad": 1.7453292519943297e-07,
+   "t_1cm_s": 11.505,
+   "t_1cm_ref_s": 11.505,
+   "t_1cm_converged": true,
+   "t_10cm_s": 13.84,
+   "t_10cm_ref_s": 13.841,
+   "t_10cm_converged": true,
+   "t_50cm_s": 15.618,
+   "t_50cm_ref_s": 15.618,
+   "t_50cm_converged": true,
+   "t_100cm_s": 16.162,
+   "t_100cm_ref_s": 16.162,
+   "t_100cm_converged": true,
+   "max_sep_first_20s_m": 1.99548,
+   "shrinks_after_1cm": true
+  },
+  {
+   "delta_deg": 0.0001,
+   "delta_rad": 1.7453292519943296e-06,
+   "t_1cm_s": 8.814,
+   "t_1cm_ref_s": 8.814,
+   "t_1cm_converged": true,
+   "t_10cm_s": 11.509,
+   "t_10cm_ref_s": 11.509,
+   "t_10cm_converged": true,
+   "t_50cm_s": 13.342,
+   "t_50cm_ref_s": 13.342,
+   "t_50cm_converged": true,
+   "t_100cm_s": 13.58,
+   "t_100cm_ref_s": 13.58,
+   "t_100cm_converged": true,
+   "max_sep_first_20s_m": 3.71874,
+   "shrinks_after_1cm": true
+  },
+  {
+   "delta_deg": 0.001,
+   "delta_rad": 1.7453292519943296e-05,
+   "t_1cm_s": 6.383,
+   "t_1cm_ref_s": 6.383,
+   "t_1cm_converged": true,
+   "t_10cm_s": 8.824,
+   "t_10cm_ref_s": 8.824,
+   "t_10cm_converged": true,
+   "t_50cm_s": 11.409,
+   "t_50cm_ref_s": 11.409,
+   "t_50cm_converged": true,
+   "t_100cm_s": 11.655,
+   "t_100cm_ref_s": 11.655,
+   "t_100cm_converged": true,
+   "max_sep_first_20s_m": 2.53686,
+   "shrinks_after_1cm": true
+  },
+  {
+   "delta_deg": 0.01,
+   "delta_rad": 0.00017453292519943296,
+   "t_1cm_s": 5.672,
+   "t_1cm_ref_s": 5.672,
+   "t_1cm_converged": true,
+   "t_10cm_s": 6.387,
+   "t_10cm_ref_s": 6.387,
+   "t_10cm_converged": true,
+   "t_50cm_s": 8.551,
+   "t_50cm_ref_s": 8.551,
+   "t_50cm_converged": true,
+   "t_100cm_s": 9.082,
+   "t_100cm_ref_s": 9.082,
+   "t_100cm_converged": true,
+   "max_sep_first_20s_m": 3.15904,
+   "shrinks_after_1cm": true
+  },
+  {
+   "delta_deg": 0.1,
+   "delta_rad": 0.0017453292519943296,
+   "t_1cm_s": 2.753,
+   "t_1cm_ref_s": 2.753,
+   "t_1cm_converged": true,
+   "t_10cm_s": 5.685,
+   "t_10cm_ref_s": 5.685,
+   "t_10cm_converged": true,
+   "t_50cm_s": 6.208,
+   "t_50cm_ref_s": 6.208,
+   "t_50cm_converged": true,
+   "t_100cm_s": 7.149,
+   "t_100cm_ref_s": 7.149,
+   "t_100cm_converged": true,
+   "max_sep_first_20s_m": 2.95818,
+   "shrinks_after_1cm": true
+  },
+  {
+   "delta_deg": 1.0,
+   "delta_rad": 0.017453292519943295,
+   "t_1cm_s": 0.0,
+   "t_1cm_ref_s": 0.0,
+   "t_1cm_converged": true,
+   "t_10cm_s": 2.751,
+   "t_10cm_ref_s": 2.751,
+   "t_10cm_converged": true,
+   "t_50cm_s": 4.307,
+   "t_50cm_ref_s": 4.307,
+   "t_50cm_converged": true,
+   "t_100cm_s": 5.565,
+   "t_100cm_ref_s": 5.565,
+   "t_100cm_converged": true,
+   "max_sep_first_20s_m": 3.21565,
+   "shrinks_after_1cm": true
+  }
+ ],
+ "C_ensemble": {
+  "n": 500,
+  "sigma_deg": 0.001,
+  "seed": 20261210,
+  "distribution": "theta1 = 120 deg + Normal(0, sigma); member 0 unperturbed",
+  "delta_range_deg": [
+   -0.0031472486530015166,
+   0.0029175718439993833
+  ],
+  "duration_s": 40.0,
+  "rms_spread_m": {
+   "0": 2e-05,
+   "2": 2e-05,
+   "4": 0.00017,
+   "6": 0.00294,
+   "8": 0.03711,
+   "10": 0.0531,
+   "12": 1.20709,
+   "15": 1.17432,
+   "20": 1.18975,
+   "30": 1.19934,
+   "40": 1.20797
+  },
+  "t_rms_10cm_s": 8.808,
+  "t_rms_50cm_s": 10.797,
+  "t_half_beyond_10cm_s": 10.301,
+  "max_energy_spread_J": 0.0017985621767557802,
+  "energy_drift_max_J": 7.920331057675867e-10
+ },
+ "D_regular_vs_chaotic": {
+  "simple_pendulum": {
+   "description": "single pendulum, L = 2 m, 120 deg",
+   "delta_deg": 0.001,
+   "max_sep_m": 0.0028613,
+   "sep_at": {
+    "5": 0.0002199,
+    "10": 0.0001779,
+    "20": 0.000633,
+    "30": 0.0013452,
+    "60": 0.0012106
+   },
+   "t_10cm_s": null,
+   "energy_J": null
+  },
+  "low_energy_double": {
+   "description": "double pendulum, 10 deg / 10 deg (low energy)",
+   "delta_deg": 0.001,
+   "max_sep_m": 2.73e-05,
+   "sep_at": {
+    "5": 1.99e-05,
+    "10": 5e-06,
+    "20": 1.54e-05,
+    "30": 1.34e-05,
+    "60": 2.7e-06
+   },
+   "t_10cm_s": null,
+   "energy_J": -28.98289217114928
+  },
+  "chaotic_double": {
+   "description": "double pendulum, 120 deg / -10 deg (hero)",
+   "delta_deg": 0.001,
+   "max_sep_m": 3.5471245,
+   "sep_at": {
+    "5": 0.0002802,
+    "10": 0.038331,
+    "20": 0.998016,
+    "30": 0.766071,
+    "60": 0.895782
+   },
+   "t_10cm_s": 8.824,
+   "energy_J": 0.1490359429502366
+  }
+ },
+ "E_prediction_horizon": {
+  "rows": [
+   {
+    "delta_deg": 1e-07,
+    "n_directions": 12,
+    "horizon_theta1_plus_s": 19.123,
+    "horizon_theta1_plus_ref_solver_s": 19.124,
+    "converged": true,
+    "median_s": 19.08,
+    "min_s": 18.055,
+    "max_s": 20.03,
+    "never_exceeded": 0
+   },
+   {
+    "delta_deg": 2.1544346900318822e-07,
+    "n_directions": 12,
+    "horizon_theta1_plus_s": 18.018,
+    "horizon_theta1_plus_ref_solver_s": 18.019,
+    "converged": true,
+    "median_s": 17.865,
+    "min_s": 17.696,
+    "max_s": 19.285,
+    "never_exceeded": 0
+   },
+   {
+    "delta_deg": 4.641588833612782e-07,
+    "n_directions": 12,
+    "horizon_theta1_plus_s": 17.677,
+    "horizon_theta1_plus_ref_solver_s": 17.678,
+    "converged": true,
+    "median_s": 16.281,
+    "min_s": 16.162,
+    "max_s": 19.144,
+    "never_exceeded": 0
+   },
+   {
+    "delta_deg": 1e-06,
+    "n_directions": 12,
+    "horizon_theta1_plus_s": 16.157,
+    "horizon_theta1_plus_ref_solver_s": 16.157,
+    "converged": true,
+    "median_s": 16.098,
+    "min_s": 16.026,
+    "max_s": 19.049,
+    "never_exceeded": 0
+   },
+   {
+    "delta_deg": 2.1544346900318822e-06,
+    "n_directions": 12,
+    "horizon_theta1_plus_s": 16.022,
+    "horizon_theta1_plus_ref_solver_s": 16.022,
+    "converged": true,
+    "median_s": 15.786,
+    "min_s": 15.126,
+    "max_s": 17.76,
+    "never_exceeded": 0
+   },
+   {
+    "delta_deg": 4.641588833612773e-06,
+    "n_directions": 12,
+    "horizon_theta1_plus_s": 15.112,
+    "horizon_theta1_plus_ref_solver_s": 15.113,
+    "converged": true,
+    "median_s": 15.098,
+    "min_s": 13.855,
+    "max_s": 16.18,
+    "never_exceeded": 0
+   },
+   {
+    "delta_deg": 1e-05,
+    "n_directions": 12,
+    "horizon_theta1_plus_s": 13.84,
+    "horizon_theta1_plus_ref_solver_s": 13.84,
+    "converged": true,
+    "median_s": 13.292,
+    "min_s": 12.797,
+    "max_s": 16.054,
+    "never_exceeded": 0
+   },
+   {
+    "delta_deg": 2.1544346900318823e-05,
+    "n_directions": 12,
+    "horizon_theta1_plus_s": 12.792,
+    "horizon_theta1_plus_ref_solver_s": 12.792,
+    "converged": true,
+    "median_s": 12.002,
+    "min_s": 11.771,
+    "max_s": 15.547,
+    "never_exceeded": 0
+   },
+   {
+    "delta_deg": 4.641588833612772e-05,
+    "n_directions": 12,
+    "horizon_theta1_plus_s": 11.783,
+    "horizon_theta1_plus_ref_solver_s": 11.783,
+    "converged": true,
+    "median_s": 11.617,
+    "min_s": 11.506,
+    "max_s": 15.073,
+    "never_exceeded": 0
+   },
+   {
+    "delta_deg": 0.0001,
+    "n_directions": 12,
+    "horizon_theta1_plus_s": 11.509,
+    "horizon_theta1_plus_ref_solver_s": 11.509,
+    "converged": true,
+    "median_s": 11.429,
+    "min_s": 10.796,
+    "max_s": 12.799,
+    "never_exceeded": 0
+   },
+   {
+    "delta_deg": 0.00021544346900318823,
+    "n_directions": 12,
+    "horizon_theta1_plus_s": 11.365,
+    "horizon_theta1_plus_ref_solver_s": 11.365,
+    "converged": true,
+    "median_s": 10.596,
+    "min_s": 10.341,
+    "max_s": 11.767,
+    "never_exceeded": 0
+   },
+   {
+    "delta_deg": 0.00046415888336127773,
+    "n_directions": 12,
+    "horizon_theta1_plus_s": 10.462,
+    "horizon_theta1_plus_ref_solver_s": 10.462,
+    "converged": true,
+    "median_s": 10.265,
+    "min_s": 8.818,
+    "max_s": 11.504,
+    "never_exceeded": 0
+   },
+   {
+    "delta_deg": 0.001,
+    "n_directions": 12,
+    "horizon_theta1_plus_s": 8.824,
+    "horizon_theta1_plus_ref_solver_s": 8.824,
+    "converged": true,
+    "median_s": 8.638,
+    "min_s": 8.523,
+    "max_s": 10.79,
+    "never_exceeded": 0
+   },
+   {
+    "delta_deg": 0.002154434690031882,
+    "n_directions": 12,
+    "horizon_theta1_plus_s": 8.517,
+    "horizon_theta1_plus_ref_solver_s": 8.517,
+    "converged": true,
+    "median_s": 7.92,
+    "min_s": 7.299,
+    "max_s": 10.338,
+    "never_exceeded": 0
+   },
+   {
+    "delta_deg": 0.004641588833612773,
+    "n_directions": 12,
+    "horizon_theta1_plus_s": 7.29,
+    "horizon_theta1_plus_ref_solver_s": 7.29,
+    "converged": true,
+    "median_s": 6.833,
+    "min_s": 6.383,
+    "max_s": 8.815,
+    "never_exceeded": 0
+   },
+   {
+    "delta_deg": 0.01,
+    "n_directions": 12,
+    "horizon_theta1_plus_s": 6.387,
+    "horizon_theta1_plus_ref_solver_s": 6.387,
+    "converged": true,
+    "median_s": 6.27,
+    "min_s": 6.175,
+    "max_s": 8.527,
+    "never_exceeded": 0
+   },
+   {
+    "delta_deg": 0.021544346900318822,
+    "n_directions": 12,
+    "horizon_theta1_plus_s": 6.172,
+    "horizon_theta1_plus_ref_solver_s": 6.172,
+    "converged": true,
+    "median_s": 6.028,
+    "min_s": 5.882,
+    "max_s": 7.296,
+    "never_exceeded": 0
+   },
+   {
+    "delta_deg": 0.046415888336127725,
+    "n_directions": 12,
+    "horizon_theta1_plus_s": 5.886,
+    "horizon_theta1_plus_ref_solver_s": 5.886,
+    "converged": true,
+    "median_s": 5.765,
+    "min_s": 5.661,
+    "max_s": 6.387,
+    "never_exceeded": 0
+   },
+   {
+    "delta_deg": 0.1,
+    "n_directions": 12,
+    "horizon_theta1_plus_s": 5.685,
+    "horizon_theta1_plus_ref_solver_s": 5.685,
+    "converged": true,
+    "median_s": 5.026,
+    "min_s": 4.342,
+    "max_s": 6.185,
+    "never_exceeded": 0
+   },
+   {
+    "delta_deg": 0.21544346900318823,
+    "n_directions": 12,
+    "horizon_theta1_plus_s": 4.329,
+    "horizon_theta1_plus_ref_solver_s": 4.329,
+    "converged": true,
+    "median_s": 3.137,
+    "min_s": 2.937,
+    "max_s": 5.907,
+    "never_exceeded": 0
+   },
+   {
+    "delta_deg": 0.46415888336127725,
+    "n_directions": 12,
+    "horizon_theta1_plus_s": 2.912,
+    "horizon_theta1_plus_ref_solver_s": 2.912,
+    "converged": true,
+    "median_s": 2.836,
+    "min_s": 2.768,
+    "max_s": 5.684,
+    "never_exceeded": 0
+   },
+   {
+    "delta_deg": 1.0,
+    "n_directions": 12,
+    "horizon_theta1_plus_s": 2.751,
+    "horizon_theta1_plus_ref_solver_s": 2.751,
+    "converged": true,
+    "median_s": 2.709,
+    "min_s": 2.626,
+    "max_s": 3.308,
+    "never_exceeded": 0
+   }
+  ],
+  "fit": {
+   "seconds_per_decade": 2.347,
+   "fit_points": 19
+  }
+ },
+ "F_lyapunov": {
+  "method": "Benettin two-trajectory renormalization; d0 = 1e-9 in normalized state space (angles in rad, angular velocities divided by sqrt(g/L1)); renormalize every 0.1 s; DOP853 rtol 1e-12",
+  "ftle_hero_per_s": {
+   "10": 0.9257,
+   "20": 0.972,
+   "50": 1.0851,
+   "100": 0.9639,
+   "200": 0.9854
+  },
+  "ftle_low_energy_per_s": {
+   "10": 0.0622,
+   "20": 0.0187,
+   "50": 0.0022,
+   "100": 0.0032,
+   "200": 0.0047
+  },
+  "pair_log_slope_per_s": 0.9868,
+  "pair_fit_window_s": [
+   0.49,
+   8.13
+  ],
+  "doubling_time_s": 0.703,
+  "limitations": [
+   "Finite-time estimate over 200 s; converges slowly and depends on the trajectory segment.",
+   "Low-energy value is not exactly zero at finite time; it decays roughly like log(t)/t for regular motion.",
+   "The pair slope is a descriptive growth rate for one perturbation, not a Lyapunov exponent."
+  ]
+ },
+ "G_map": {
+  "grid": 256,
+  "angle_range_deg": [
+   -180,
+   180
+  ],
+  "metric": "finite-time Lyapunov estimate (1/s), Benettin method",
+  "perturbation": "theta1 + 1e-8 rad, renormalized every 0.1 s in normalized state space",
+  "integrator": "vectorized RK4, h = 0.002 s",
+  "durations_s": [
+   5.0,
+   10.0,
+   20.0,
+   30.0
+  ],
+  "energy_drift_J": {
+   "median": 4.852301578317508e-07,
+   "p99": 5.934203550417298e-06,
+   "max": 1.6978339793638497e-05
+  },
+  "stats": {
+   "5": {
+    "median": 0.7183018922805786,
+    "p90": 1.6754150390625,
+    "frac_above_0p5": 0.634124755859375
+   },
+   "10": {
+    "median": 0.7751809358596802,
+    "p90": 1.5692660808563232,
+    "frac_above_0p5": 0.59613037109375
+   },
+   "20": {
+    "median": 0.8300424218177795,
+    "p90": 1.501521110534668,
+    "frac_above_0p5": 0.603668212890625
+   },
+   "30": {
+    "median": 0.8559104204177856,
+    "p90": 1.4721119403839111,
+    "frac_above_0p5": 0.6063232421875
+   }
+  },
+  "hero_cell_ftle_T20": 0.7920153141021729,
+  "limitations": [
+   "Finite-time metric; values change with duration, perturbation direction and integrator.",
+   "Only zero initial velocities are mapped (one 2D slice of a 4D state space).",
+   "Not a definitive classification of chaotic versus regular motion."
+  ]
+ },
+ "runtime_s": 569.7,
+ "generated": "2026-12-10 19:05:45"
+}

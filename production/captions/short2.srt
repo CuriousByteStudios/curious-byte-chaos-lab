@@ -1,0 +1,38 @@
+1
+00:00:00,300 --> 00:00:03,208
+These pendulums started almost exactly the
+same.
+
+2
+00:00:03,116 --> 00:00:04,428
+Not one pendulum.
+
+3
+00:00:04,378 --> 00:00:05,269
+100.
+
+4
+00:00:05,269 --> 00:00:08,116
+Their starts differ by a few thousandths
+of a degree.
+
+5
+00:00:08,060 --> 00:00:09,483
+Same equations.
+
+6
+00:00:09,433 --> 00:00:10,696
+No randomness.
+
+7
+00:00:10,696 --> 00:00:11,525
+Watch.
+
+8
+00:00:26,345 --> 00:00:28,783
+12 seconds later, they're everywhere.
+
+9
+00:00:28,733 --> 00:00:31,345
+This is why tiny uncertainties can matter.
+

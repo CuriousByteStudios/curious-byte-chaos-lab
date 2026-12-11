@@ -1,0 +1,498 @@
+1
+00:00:01,300 --> 00:00:05,124
+These two pendulums obey exactly the same
+laws of physics.
+
+2
+00:00:05,074 --> 00:00:06,262
+Same gravity.
+
+3
+00:00:06,262 --> 00:00:07,426
+Same mass.
+
+4
+00:00:07,426 --> 00:00:08,490
+Same length.
+
+5
+00:00:08,417 --> 00:00:12,179
+We changed just one starting angle… by a
+thousandth of a degree.
+
+6
+00:00:12,083 --> 00:00:13,383
+Watch what happens.
+
+7
+00:00:24,160 --> 00:00:27,674
+A double pendulum is just a pendulum
+hanging from another pendulum.
+
+8
+00:00:27,576 --> 00:00:29,309
+Ours is a simulation.
+
+9
+00:00:29,259 --> 00:00:30,942
+Two 1 kg weights.
+
+10
+00:00:30,942 --> 00:00:32,427
+Two 1 m rods.
+
+11
+00:00:32,427 --> 00:00:33,615
+Earth's gravity.
+
+12
+00:00:33,615 --> 00:00:37,006
+No friction, no air, and no randomness
+anywhere.
+
+13
+00:00:36,944 --> 00:00:39,444
+Its motion follows exact equations.
+
+14
+00:00:39,394 --> 00:00:43,527
+Give them a starting position, and they
+decide everything that happens next.
+
+15
+00:00:43,385 --> 00:00:46,730
+So if I know exactly how it starts, I know
+how it ends?
+
+16
+00:00:46,530 --> 00:00:47,867
+That's the idea.
+
+17
+00:00:47,817 --> 00:00:48,906
+Let's test it.
+
+18
+00:00:49,602 --> 00:00:52,572
+Two identical pendulums, released from
+rest.
+
+19
+00:00:52,522 --> 00:00:55,419
+The top rod starts at 120 degrees.
+
+20
+00:00:55,362 --> 00:00:58,679
+Pendulum B starts 0.001 degrees further
+round.
+
+21
+00:00:58,629 --> 00:01:02,280
+At the tip, that's a gap of 0.017
+millimetres.
+
+22
+00:01:02,209 --> 00:01:03,472
+So what happens?
+
+23
+00:01:03,422 --> 00:01:08,003
+Do they stay together, drift apart slowly,
+or end up doing completely different
+
+24
+00:01:08,003 --> 00:01:08,409
+things?
+
+25
+00:01:08,271 --> 00:01:11,211
+Surely a difference that small can't
+matter much.
+
+26
+00:01:15,907 --> 00:01:18,593
+For the first few seconds, they move as
+one.
+
+27
+00:01:18,543 --> 00:01:21,129
+Pendulum B's ghost sits right on top of A.
+
+28
+00:01:21,457 --> 00:01:25,145
+Just after 6 seconds, the tips are 1
+centimetre apart.
+
+29
+00:01:25,039 --> 00:01:27,997
+At 8.8 seconds, 10 centimetres.
+
+30
+00:01:27,975 --> 00:01:30,475
+They even drifted back together for a
+moment.
+
+31
+00:01:30,425 --> 00:01:34,670
+Then, at around 11.5 seconds, they really
+split.
+
+32
+00:01:34,670 --> 00:01:36,192
+More than a metre apart.
+
+33
+00:01:36,124 --> 00:01:38,550
+Nothing changed in the laws of physics.
+
+34
+00:01:38,500 --> 00:01:42,997
+That tiny difference at the start simply
+grew, until the two pendulums were doing
+
+35
+00:01:42,997 --> 00:01:44,552
+completely different things.
+
+36
+00:01:45,368 --> 00:01:46,392
+Hang on.
+
+37
+00:01:46,342 --> 00:01:48,889
+Couldn't that just be the computer
+rounding numbers?
+
+38
+00:01:48,741 --> 00:01:49,706
+We checked.
+
+39
+00:01:49,656 --> 00:01:54,342
+Eight different solver settings, from
+coarse to extremely precise, all agree on
+when
+
+40
+00:01:54,342 --> 00:01:56,909
+they separate, to within 1/10,000 of a
+second.
+
+41
+00:01:56,843 --> 00:02:00,122
+Rounding errors only catch up after 17
+seconds.
+
+42
+00:02:00,072 --> 00:02:02,114
+Long after the pendulums have parted.
+
+43
+00:02:03,038 --> 00:02:05,228
+Here it is again, at quarter speed.
+
+44
+00:02:05,130 --> 00:02:07,877
+The difference was there from the very
+first moment.
+
+45
+00:02:07,827 --> 00:02:09,622
+It was just too small to see.
+
+46
+00:02:09,582 --> 00:02:13,641
+On this graph, each gridline is 10 times
+bigger than the one below.
+
+47
+00:02:13,591 --> 00:02:15,757
+The gap climbs in a rough straight line.
+
+48
+00:02:15,757 --> 00:02:17,539
+That's exponential growth.
+
+49
+00:02:17,539 --> 00:02:20,856
+On average, it doubles every 0.7 seconds.
+
+50
+00:02:21,560 --> 00:02:25,202
+So how small does the difference have to
+be before it stops mattering?
+
+51
+00:02:25,080 --> 00:02:29,466
+We tried starting differences from 1
+degree, all the way down to a millionth of
+a
+
+52
+00:02:29,466 --> 00:02:29,845
+degree.
+
+53
+00:02:29,795 --> 00:02:31,416
+Plus one exact copy.
+
+54
+00:02:31,363 --> 00:02:33,640
+The exact copy never separates.
+
+55
+00:02:33,590 --> 00:02:34,914
+Not even slightly.
+
+56
+00:02:34,914 --> 00:02:36,981
+Same start, same future.
+
+57
+00:02:36,981 --> 00:02:38,887
+That's what deterministic means.
+
+58
+00:02:38,829 --> 00:02:40,846
+Everything else separates eventually.
+
+59
+00:02:40,796 --> 00:02:44,001
+A millionth of a degree held out for 16
+seconds.
+
+60
+00:02:43,949 --> 00:02:49,449
+Each time we made the starting error 10
+times smaller, we gained only about 2⅓
+
+61
+00:02:49,449 --> 00:02:50,013
+seconds.
+
+62
+00:02:50,992 --> 00:02:55,026
+Now, in the real world, nobody knows a
+starting angle perfectly.
+
+63
+00:02:54,960 --> 00:02:58,054
+So instead of one pendulum, we released
+500.
+
+64
+00:02:58,004 --> 00:03:01,495
+Their starting angles differ by just a few
+thousandths of a degree.
+
+65
+00:03:01,461 --> 00:03:04,394
+For six seconds, they look like a single
+pendulum.
+
+66
+00:03:04,283 --> 00:03:05,620
+Then they come apart.
+
+67
+00:03:05,570 --> 00:03:07,897
+Every one follows the same equations.
+
+68
+00:03:07,897 --> 00:03:11,461
+But their futures spread out across the
+space the pendulum can reach.
+
+69
+00:03:17,283 --> 00:03:19,771
+So is every double pendulum chaotic?
+
+70
+00:03:19,580 --> 00:03:20,396
+No.
+
+71
+00:03:20,346 --> 00:03:25,136
+Release one gently, from 10 degrees, and
+give it the same 0.001-degree nudge.
+
+72
+00:03:25,089 --> 00:03:29,929
+After a full minute, the tips are still
+less than 0.03 millimetres apart.
+
+73
+00:03:29,826 --> 00:03:33,687
+A single pendulum drifts too, but slowly,
+and steadily.
+
+74
+00:03:33,637 --> 00:03:36,942
+Chaos needs enough energy, and the right
+configuration.
+
+75
+00:03:37,788 --> 00:03:40,053
+So, can we predict chaos?
+
+76
+00:03:40,003 --> 00:03:43,679
+The real question is: how accurately, and
+for how long?
+
+77
+00:03:43,619 --> 00:03:47,000
+Say a prediction is useful while it stays
+within 10 centimetres of the real thing.
+
+78
+00:03:47,950 --> 00:03:49,076
+That's this ring.
+
+79
+00:03:49,038 --> 00:03:54,546
+Start 0.001 degrees off, and the
+prediction leaves the ring after 8.8
+seconds.
+
+80
+00:03:54,439 --> 00:03:57,458
+A better measurement buys time, but not
+much.
+
+81
+00:03:57,408 --> 00:04:00,762
+A thousand times more precision adds about
+7 seconds.
+
+82
+00:04:00,762 --> 00:04:04,166
+And if you ask for more accuracy, the
+horizon gets shorter.
+
+83
+00:04:05,085 --> 00:04:08,303
+And different starting positions behave
+very differently.
+
+84
+00:04:08,253 --> 00:04:10,481
+So we mapped 65,536 of them.
+
+85
+00:04:10,438 --> 00:04:12,282
+Each pixel is one start.
+
+86
+00:04:12,232 --> 00:04:14,794
+Bright means tiny differences grew fast.
+
+87
+00:04:14,794 --> 00:04:18,754
+Dark means they stayed small, at least for
+the 20 seconds we watched.
+
+88
+00:04:18,688 --> 00:04:21,287
+Gentle starts sit in the dark, calm
+middle.
+
+89
+00:04:21,237 --> 00:04:25,989
+Our hero starts out here, outside the calm
+island, where tiny differences grow.
+
+90
+00:04:27,122 --> 00:04:31,870
+This sensitivity is part of why some
+systems are hard to forecast far ahead,
+even
+
+91
+00:04:31,870 --> 00:04:33,805
+when we understand their physics.
+
+92
+00:04:33,699 --> 00:04:39,338
+In 1963, the meteorologist Edward Lorenz
+found the same behaviour in a tiny model
+of
+
+93
+00:04:39,338 --> 00:04:40,345
+the atmosphere.
+
+94
+00:04:40,295 --> 00:04:42,683
+That's where the butterfly effect gets its
+name.
+
+95
+00:04:42,643 --> 00:04:45,539
+Real weather is far more complicated than
+a pendulum.
+
+96
+00:04:45,489 --> 00:04:48,781
+So this experiment can't tell you how long
+forecasts last.
+
+97
+00:04:48,781 --> 00:04:50,291
+It shows the mechanism.
+
+98
+00:04:50,291 --> 00:04:52,457
+Small uncertainties, growing.
+
+99
+00:04:54,485 --> 00:04:56,836
+Chaos isn't the absence of rules.
+
+100
+00:04:56,786 --> 00:05:01,213
+It's what can happen when precise rules
+make the future exquisitely sensitive to
+the
+
+101
+00:05:01,213 --> 00:05:01,477
+past.
+
+102
+00:05:05,886 --> 00:05:09,458
+So we can know the rules, and still lose
+track of the future?
+
+103
+00:05:09,314 --> 00:05:10,440
+Exactly.
+
+104
+00:05:10,390 --> 00:05:12,692
+That's what makes chaos so fascinating.
+
+105
+00:05:12,563 --> 00:05:16,681
+Try the experiment yourself in the Chaos
+Lab. Change the angle, and find out how
+
+106
+00:05:16,681 --> 00:05:19,975
+long you can predict the future. The link
+is in the description.
+
+107
+00:05:20,415 --> 00:05:25,760
+Every episode, we take something familiar,
+challenge an assumption and run a real
+
+108
+00:05:25,760 --> 00:05:26,486
+experiment.
+
+109
+00:05:26,436 --> 00:05:30,436
+If you're curious about how the world
+works, join Byte and Logic.
+

@@ -1,0 +1,51 @@
+1
+00:00:00,300 --> 00:00:04,800
+If physics follows rules, why can't we
+always predict what happens next?
+
+2
+00:00:05,105 --> 00:00:07,209
+A simple pendulum is easy.
+
+3
+00:00:07,159 --> 00:00:10,748
+Nudge its start, and the prediction stays
+close for a whole minute.
+
+4
+00:00:13,161 --> 00:00:17,344
+Hang a second pendulum on the first, and
+nudge it by 0.001 degrees.
+
+5
+00:00:17,252 --> 00:00:21,113
+Our prediction is useful while it stays
+inside this 10-centimetre ring.
+
+6
+00:00:22,181 --> 00:00:23,827
+8.8 seconds.
+
+7
+00:00:23,777 --> 00:00:24,606
+Gone.
+
+8
+00:00:26,836 --> 00:00:30,797
+Measure 1,000 times better, and you buy
+about 7 more seconds.
+
+9
+00:00:32,970 --> 00:00:35,915
+Weather has the same problem, on a much
+bigger scale.
+
+10
+00:00:35,865 --> 00:00:38,266
+Tiny errors in today's measurements grow.
+
+11
+00:00:40,726 --> 00:00:43,758
+Knowing the rules doesn't always mean
+knowing the future.
+

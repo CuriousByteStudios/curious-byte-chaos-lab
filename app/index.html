@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; frame-src 'none'; object-src 'none'; base-uri 'self'; form-action 'none'">
+<title>Curious Byte — Chaos Lab</title>
+<meta name="description" content="Two double pendulums, the same physics, a starting angle 0.001° apart. Run the experiment yourself: chaos, the butterfly effect and the limits of prediction.">
+<meta property="og:title" content="Curious Byte — Chaos Lab">
+<meta property="og:description" content="Same laws. Almost identical beginnings. Different futures.">
+<meta property="og:image" content="og.png">
+<meta name="theme-color" content="#070b1a">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="top">
+  <div class="brand">
+    <svg class="logo" viewBox="0 0 32 32" aria-hidden="true"><circle cx="16" cy="5" r="2.4" fill="#f6f1e7"/><path d="M16 5 L9 15 L19 25" stroke="#f6f1e7" stroke-width="1.8" fill="none"/><circle cx="9" cy="15" r="3" fill="#22e3f0"/><circle cx="19" cy="25" r="3.4" fill="#ffb547"/></svg>
+    <div>
+      <h1>Curious Byte <span>— Chaos Lab</span></h1>
+      <p class="sub">Same laws. Almost identical beginnings. Different futures.</p>
+    </div>
+  </div>
+  <nav class="tabs" role="tablist" aria-label="Chaos Lab sections">
+    <button role="tab" id="tab-arena" aria-controls="arena" aria-selected="true">Chaos Arena</button>
+    <button role="tab" id="tab-butterfly" aria-controls="butterfly" aria-selected="false" tabindex="-1">Butterfly Effect</button>
+    <button role="tab" id="tab-horizon" aria-controls="horizon" aria-selected="false" tabindex="-1">Prediction Horizon</button>
+    <button role="tab" id="tab-atlas" aria-controls="atlas" aria-selected="false" tabindex="-1">Chaos Atlas</button>
+    <button role="tab" id="tab-science" aria-controls="science" aria-selected="false" tabindex="-1">Science Behind It</button>
+  </nav>
+</header>
+
+<main id="main">
+<!-- ================================================================ CHAOS ARENA -->
+<section id="arena" role="tabpanel" aria-labelledby="tab-arena" class="panel">
+  <div class="arena-grid">
+    <div class="stagewrap">
+      <div class="viewport" id="arena-view">
+        <canvas id="arena-gl" aria-label="3D view of two double pendulums"></canvas>
+        <canvas id="arena-2d" aria-label="2D scientific view of two double pendulums" hidden></canvas>
+        <div class="hud" aria-live="polite">
+          <div class="metric"><span>Time</span><b id="m-time">0.00 s</b></div>
+          <div class="metric"><span>Start difference</span><b id="m-delta">0.001°</b></div>
+          <div class="metric"><span>Endpoint separation</span><b id="m-sep">0 cm</b></div>
+          <div class="metric"><span>Max so far</span><b id="m-max">0 cm</b></div>
+          <div class="metric"><span>First crossing</span><b id="m-cross">—</b></div>
+          <div class="metric"><span>Energy drift</span><b id="m-drift">0</b></div>
+          <div class="metric"><span>Prediction horizon</span><b id="m-horizon">—</b></div>
+        </div>
+        <div class="legend"><span class="dot a"></span>Pendulum A <span class="dot b"></span>Pendulum B <span id="m-speed" class="speed"></span></div>
+        <div class="computing" id="arena-computing" hidden>computing…</div>
+      </div>
+      <div class="transport" role="group" aria-label="Playback">
+        <button id="a-play" class="primary" aria-label="Play">▶ Play</button>
+        <button id="a-step" aria-label="Step forward one frame">Step ▸</button>
+        <button id="a-reset" aria-label="Reset to start">⟲ Reset</button>
+        <button id="a-restart" aria-label="Restart with current parameters">Restart with parameters</button>
+        <label class="inline"><input type="checkbox" id="a-slow"> Slow motion</label>
+        <button id="a-full" aria-label="Fullscreen">⛶</button>
+        <input type="range" id="a-scrub" min="0" max="1000" value="0" step="1" aria-label="Timeline">
+      </div>
+      <div class="graphs">
+        <figure><figcaption>Endpoint separation <label class="inline small"><input type="checkbox" id="g-log" checked> log scale</label></figcaption><canvas id="g-sep"></canvas></figure>
+        <figure><figcaption>Angles θ₁ (solid), θ₂ (dashed), unwrapped, deg</figcaption><canvas id="g-ang"></canvas></figure>
+        <figure><figcaption>Angular velocities ω₁, ω₂ (rad/s)</figcaption><canvas id="g-vel"></canvas></figure>
+        <figure><figcaption>Mechanical energy (J)</figcaption><canvas id="g-en"></canvas></figure>
+      </div>
+    </div>
+    <aside class="controls" aria-label="Experiment controls">
+      <label>Preset
+        <select id="preset"></select>
+      </label>
+      <p class="hint" id="preset-note"></p>
+      <label>View
+        <select id="view">
+          <option value="side">Side-by-side</option>
+          <option value="overlay" selected>Overlaid (ghost)</option>
+          <option value="cinema">Cinematic 3D</option>
+          <option value="sci">Scientific 2D</option>
+          <option value="trails">Motion trails only</option>
+        </select>
+      </label>
+      <fieldset><legend>Starting angles</legend>
+        <label>θ₁ <output id="o-t1"></output><input type="range" id="c-t1" min="-180" max="180" step="0.5"></label>
+        <label>θ₂ <output id="o-t2"></output><input type="range" id="c-t2" min="-180" max="180" step="0.5"></label>
+        <label>ω₁ (rad/s) <output id="o-w1"></output><input type="range" id="c-w1" min="-6" max="6" step="0.1"></label>
+        <label>ω₂ (rad/s) <output id="o-w2"></output><input type="range" id="c-w2" min="-6" max="6" step="0.1"></label>
+      </fieldset>
+      <fieldset><legend>Perturbation (B = A + δ on θ₁)</legend>
+        <label>δ <output id="o-pert"></output><input type="range" id="c-pert" min="-9" max="0" step="0.25" aria-describedby="pert-help"></label>
+        <label class="inline"><input type="checkbox" id="c-zero"> δ = 0 (identical twins)</label>
+        <p class="hint" id="pert-help">Logarithmic: 10⁻⁹° to 1°.</p>
+      </fieldset>
+      <fieldset><legend>System</legend>
+        <label>L₁ (m) <output id="o-L1"></output><input type="range" id="c-L1" min="0.3" max="2" step="0.05"></label>
+        <label>L₂ (m) <output id="o-L2"></output><input type="range" id="c-L2" min="0.3" max="2" step="0.05"></label>
+        <label>m₁ (kg) <output id="o-m1"></output><input type="range" id="c-m1" min="0.2" max="5" step="0.1"></label>
+        <label>m₂ (kg) <output id="o-m2"></output><input type="range" id="c-m2" min="0.2" max="5" step="0.1"></label>
+        <label>g (m/s²) <output id="o-g"></output><input type="range" id="c-g" min="1" max="25" step="0.01"></label>
+      </fieldset>
+      <fieldset><legend>Playback</legend>
+        <label>Speed <output id="o-speed"></output><input type="range" id="c-speed" min="-3" max="2" step="1"></label>
+        <label>Duration (s) <output id="o-dur"></output><input type="range" id="c-dur" min="10" max="120" step="5"></label>
+        <label>Trail length (s) <output id="o-trail"></output><input type="range" id="c-trail" min="0" max="10" step="0.5"></label>
+        <label>Trail brightness <output id="o-bright"></output><input type="range" id="c-bright" min="0.1" max="2" step="0.1"></label>
+        <label>Tolerance for “prediction horizon” (cm) <output id="o-tol"></output><input type="range" id="c-tol" min="1" max="100" step="1"></label>
+      </fieldset>
+      <p class="hint">Physics: fixed-step RK4 at 1/1200 s, independent of the frame rate. Same model as the episode (point masses, massless rods, no friction).</p>
+    </aside>
+  </div>
+</section>
+
+<!-- ================================================================ BUTTERFLY -->
+<section id="butterfly" role="tabpanel" aria-labelledby="tab-butterfly" class="panel" hidden>
+  <div class="arena-grid">
+    <div class="stagewrap">
+      <div class="viewport tall" id="bf-view">
+        <canvas id="bf-gl" aria-label="Ensemble of double pendulums"></canvas>
+        <canvas id="bf-2d" hidden aria-label="Density of outer bob positions"></canvas>
+        <div class="hud" aria-live="polite">
+          <div class="metric"><span>Time</span><b id="b-time">0.00 s</b></div>
+          <div class="metric"><span>Pendulums</span><b id="b-n">100</b></div>
+          <div class="metric"><span>Start spread (σ)</span><b id="b-sig">0.001°</b></div>
+          <div class="metric"><span>Spread of outer bobs (RMS)</span><b id="b-rms">0 cm</b></div>
+          <div class="metric"><span>Beyond 10 cm of the reference</span><b id="b-frac">0%</b></div>
+        </div>
+        <div class="computing" id="bf-computing" hidden>computing…</div>
+      </div>
+      <div class="transport">
+        <button id="b-play" class="primary">▶ Play</button>
+        <button id="b-reset">⟲ Reset</button>
+        <button id="b-restart">Restart with parameters</button>
+        <button id="b-full" aria-label="Fullscreen">⛶</button>
+        <input type="range" id="b-scrub" min="0" max="1000" value="0" aria-label="Timeline">
+      </div>
+      <div class="graphs one"><figure><figcaption>Spread of outer bobs (RMS distance from the ensemble centre, m)</figcaption><canvas id="b-graph"></canvas></figure></div>
+    </div>
+    <aside class="controls">
+      <label>Pendulums <select id="b-count"><option>10</option><option>50</option><option selected>100</option><option>250</option><option>500</option></select></label>
+      <label>Initial uncertainty σ <output id="o-bsig"></output><input type="range" id="c-bsig" min="-6" max="0" step="0.25"></label>
+      <p class="hint">Each pendulum starts at θ₁ = 120° + a random offset drawn from a normal distribution (σ above, fixed seed), θ₂ = −10°. The random draw only sets the <em>starting</em> uncertainty. Every pendulum then follows the same deterministic equations.</p>
+      <label>Render <select id="b-mode"><option value="combined" selected>Combined</option><option value="rods">All pendulum rods</option><option value="bobs">Endpoint particles</option><option value="trails">Glowing motion trails</option><option value="density">Density map (2D)</option></select></label>
+      <label>Duration (s) <output id="o-bdur"></output><input type="range" id="c-bdur" min="10" max="60" step="5"></label>
+      <label>Trail length (s) <output id="o-btrail"></output><input type="range" id="c-btrail" min="0" max="4" step="0.25"></label>
+      <label>Speed <output id="o-bspeed"></output><input type="range" id="c-bspeed" min="-2" max="1" step="1"></label>
+      <label>Rendering density <output id="o-bdens"></output><input type="range" id="c-bdens" min="0.2" max="2" step="0.1"></label>
+      <p class="hint" id="bf-perf"></p>
+    </aside>
+  </div>
+</section>
+
+<!-- ================================================================ PREDICTION HORIZON -->
+<section id="horizon" role="tabpanel" aria-labelledby="tab-horizon" class="panel" hidden>
+  <div class="arena-grid">
+    <div class="stagewrap">
+      <div class="viewport" id="hz-view">
+        <canvas id="hz-canvas" aria-label="Reference and predicted pendulum with the error boundary"></canvas>
+        <div class="hud" aria-live="polite">
+          <div class="metric"><span>Time</span><b id="h-time">0.00 s</b></div>
+          <div class="metric"><span>Prediction error</span><b id="h-err">0 cm</b></div>
+          <div class="metric"><span>Tolerance</span><b id="h-tol">10 cm</b></div>
+          <div class="metric"><span>Measured horizon</span><b id="h-hor">—</b></div>
+        </div>
+      </div>
+      <div class="transport">
+        <button id="h-play" class="primary">▶ Play</button>
+        <button id="h-reset">⟲ Reset</button>
+        <button id="h-run">Measure horizon</button>
+        <input type="range" id="h-scrub" min="0" max="1000" value="0" aria-label="Timeline">
+      </div>
+      <div class="graphs two">
+        <figure><figcaption>Prediction error vs time (12 perturbation directions, log scale)</figcaption><canvas id="h-err-graph"></canvas></figure>
+        <figure><figcaption>Useful prediction time vs starting uncertainty</figcaption><canvas id="h-curve"></canvas></figure>
+      </div>
+      <p class="explain" id="h-explain"></p>
+    </div>
+    <aside class="controls">
+      <label>Baseline <select id="h-base"><option value="hero" selected>Hero: θ₁ 120°, θ₂ −10°</option><option value="regular">Regular: θ₁ 10°, θ₂ 10°</option><option value="high">High energy: θ₁ 170°, θ₂ −40°</option><option value="custom">Custom (from Chaos Arena)</option></select></label>
+      <label>Starting uncertainty δ <output id="o-hdel"></output><input type="range" id="c-hdel" min="-7" max="0" step="0.25"></label>
+      <label>Acceptable error (cm) <output id="o-htol"></output><input type="range" id="c-htol" min="1" max="100" step="1"></label>
+      <label>Duration (s) <output id="o-hdur"></output><input type="range" id="c-hdur" min="10" max="60" step="5"></label>
+      <p class="hint">“Measure horizon” runs the reference and 12 predictions whose starting angles are off by δ in different directions (θ₁, θ₂ and mixtures). The horizon is when the predicted outer bob first lands more than the tolerance away from the reference. Band = the range across those 12 runs; nothing is drawn that was not computed.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- ================================================================ ATLAS -->
+<section id="atlas" role="tabpanel" aria-labelledby="tab-atlas" class="panel" hidden>
+  <div class="arena-grid">
+    <div class="stagewrap">
+      <div class="viewport square" id="at-view">
+        <canvas id="at-canvas" tabindex="0" aria-label="Finite-time sensitivity map. Arrow keys pan, plus and minus zoom, Enter loads the point into the Chaos Arena."></canvas>
+        <div class="tooltip" id="at-tip" hidden></div>
+      </div>
+      <div class="transport">
+        <button id="at-in">＋ Zoom</button><button id="at-out">－ Zoom</button><button id="at-home">Reset view</button>
+        <span class="hint" id="at-coords"></span>
+      </div>
+    </div>
+    <aside class="controls">
+      <label>Simulation interval <select id="at-dur"></select></label>
+      <label>Colour <select id="at-layer"><option value="ftle" selected>Finite-time sensitivity (FTLE, 1/s)</option><option value="energy">Total energy (J)</option></select></label>
+      <canvas id="at-legend" class="legendbar" aria-label="Colour legend"></canvas>
+      <p class="hint">Each pixel is one starting configuration (θ₁ across, θ₂ up, both pendulums at rest). Colour is a <b>finite-time</b> estimate of how fast a tiny difference grows: we nudged θ₁ by 10⁻⁸ rad and tracked the growth for the chosen interval (Benettin renormalization, RK4). Dark regions grew slowly <em>within this interval</em>; bright regions grew fast.</p>
+      <p class="hint warn">This is a finite-time sensitivity map, not a definitive chaos classification. It depends on the duration, energy, starting velocities (zero here), the perturbation and the metric.</p>
+      <p class="hint">Click a point (or press Enter) to load it into the Chaos Arena.</p>
+    </aside>
+  </div>
+</section>
+
+<!-- ================================================================ SCIENCE -->
+<section id="science" role="tabpanel" aria-labelledby="tab-science" class="panel prose" hidden>
+  <div id="science-body"></div>
+</section>
+</main>
+
+<footer class="foot">
+  <p>Curious Byte — Discover. Experiment. Understand. · <span id="foot-links"></span></p>
+  <p class="small">Static site: no accounts, no cookies, no analytics, no external requests. All simulations run in your browser.</p>
+</footer>
+<script type="module" src="js/main.js"></script>
+</body>
+</html>

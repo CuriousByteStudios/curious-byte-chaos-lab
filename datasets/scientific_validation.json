@@ -1,0 +1,125 @@
+{
+ "engine_version": "1.0.0",
+ "generated": "2026-12-10 19:07:20",
+ "unit_tests": {
+  "run": 8,
+  "failures": 0,
+  "errors": 0,
+  "passed": true
+ },
+ "identical_initial_conditions": {
+  "max_abs_state_difference": 0.0,
+  "duration_s": 30
+ },
+ "energy": {
+  "E0_J": 0.1490359429502366,
+  "normalization": "(m1 g L1 + m2 g (L1+L2)) = 39.24 J, because E0 ~ 0.15 J is near zero",
+  "duration_s": 60,
+  "solvers": {
+   "dop853_rtol1e-10": {
+    "max_abs_drift_J": 1.0417520179828443e-07,
+    "normalized_drift": 3.539762208572356e-09
+   },
+   "dop853_rtol1e-12": {
+    "max_abs_drift_J": 7.084697273285201e-10,
+    "normalized_drift": 2.4073045440996264e-11
+   }
+  },
+  "max_abs_drift_J": 7.084697273285201e-10,
+  "target": "normalized < 1e-6",
+  "passed": true
+ },
+ "equilibrium": {
+  "max_abs_state": 0.0,
+  "duration_s": 60
+ },
+ "small_angle": {
+  "slow_mode_period_predicted_s": 2.621052430089015,
+  "max_rel_error_vs_linear": 2.1404331263679723e-06
+ },
+ "convergence": {
+  "crossing_times_s": {
+   "DOP853 1e-10": {
+    "1cm": 6.382616981939774,
+    "10cm": 8.823685336776657,
+    "50cm": 11.40857528677499
+   },
+   "DOP853 1e-12": {
+    "1cm": 6.382616983757759,
+    "10cm": 8.823685415132049,
+    "50cm": 11.408575680495696
+   },
+   "DOP853 1e-13": {
+    "1cm": 6.382616983724497,
+    "10cm": 8.823685414002492,
+    "50cm": 11.408575674962503
+   },
+   "Radau 1e-11": {
+    "1cm": 6.382616983713531,
+    "10cm": 8.823685413952006,
+    "50cm": 11.408575674742169
+   },
+   "LSODA 1e-12": {
+    "1cm": 6.382617247494977,
+    "10cm": 8.823685996125647,
+    "50cm": 11.408575787703548
+   },
+   "RK4 h=0.002": {
+    "1cm": 6.382619148939548,
+    "10cm": 8.823732408614376,
+    "50cm": 11.408582531443123
+   },
+   "RK4 h=0.001": {
+    "1cm": 6.382619090252736,
+    "10cm": 8.8237309652934,
+    "50cm": 11.408575811340306
+   },
+   "RK4 h=0.0005": {
+    "1cm": 6.382619085955044,
+    "10cm": 8.823730842445173,
+    "50cm": 11.408575227547173
+   }
+  },
+  "max_spread_s": {
+   "1cm": 2.1669997742890246e-06,
+   "10cm": 4.7071837718348775e-05,
+   "50cm": 7.3038959502724765e-06
+  },
+  "validated_interval_s": 17.175,
+  "note": "All methods agree on the divergence timing; solver-to-solver error on the same start stays < 1 mm until the validated interval ends."
+ },
+ "coordinates": {
+  "max_rod1_length_error_m": 1.1102230246251565e-16,
+  "max_rod2_length_error_m": 2.220446049250313e-16
+ },
+ "frame_rate_independence": {
+  "max_difference_t6s": 0.0,
+  "note": "Physics step fixed at 1/1200 s; output at 30 Hz vs 120 Hz is bit-identical."
+ },
+ "browser_consistency": {
+  "integrator": "fixed-step RK4, h = 1/1200 s",
+  "reference": "SciPy DOP853 rtol 1e-12 atol 1e-14",
+  "max_endpoint_error_m_t_le_8s": 8.978787851044318e-07,
+  "endpoint_error_m_at": {
+   "2": 4.977222232718056e-07,
+   "4": 7.546703188589587e-08,
+   "6": 5.456627220591647e-07,
+   "8": 2.287261876647382e-07,
+   "10": 2.6601329175075713e-07,
+   "12": 7.850755486564802e-06,
+   "15": 3.795553688925288e-05,
+   "20": 0.01124838250926884
+  },
+  "crossing_10cm_s": {
+   "browser": 8.823818640420678,
+   "python": 8.8237
+  },
+  "crossing_50cm_s": {
+   "browser": 11.408574789305902,
+   "python": 11.4086
+  },
+  "energy_drift_J_30s": 1.4913657864212837e-08,
+  "failures": 0,
+  "note": "Independent implementations agree closely over the validated interval; they are not expected to agree indefinitely for a chaotic trajectory."
+ }
+}
