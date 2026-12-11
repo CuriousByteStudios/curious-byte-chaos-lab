@@ -1,1 +1,5 @@
-{"app_url": null, "_note": "Set app_url to the verified deployed Chaos Lab URL, then re-render the outro."}
+{
+ "app_url": "https://curious-byte-chaos-lab.onrender.com",
+ "_note": "app_url verified live 2026-12-10. Set episode_url after the YouTube upload, then re-run production/publishing/make_metadata.py.",
+ "episode_url": null
+}

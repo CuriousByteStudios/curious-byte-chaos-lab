@@ -87,7 +87,7 @@ In 1963 the meteorologist Edward Lorenz found the same behaviour in a simple mod
 
 ### Try it yourself
 
-Everything runs in your browser in the **Chaos Lab**: change the angle, the difference, even the gravity (Moon or Mars), and find out how long you can predict the future: [CHAOS LAB URL]
+Everything runs in your browser in the **Chaos Lab**: change the angle, the difference, even the gravity (Moon or Mars), and find out how long you can predict the future: https://curious-byte-chaos-lab.onrender.com
 
 The methods, validation tests and datasets are all there too.
 

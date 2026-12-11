@@ -28,4 +28,4 @@ What should we put to the test next?
 ## 4. Chaos Lab challenge (image: production/final/promo_square.jpg)
 
 Challenge: in the Chaos Lab, find a starting position where two pendulums 0.001° apart stay together for the full 40 seconds. (Hint: the dark island in the Chaos Atlas.)
-Try it: [CHAOS LAB URL]
+Try it: https://curious-byte-chaos-lab.onrender.com

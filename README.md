@@ -2,6 +2,8 @@
 
 **Same laws. Almost identical beginnings. Different futures.**
 
+▶ **Try it live: https://curious-byte-chaos-lab.onrender.com**
+
 The interactive lab and reproducible science behind the Curious Byte episode *"We Changed an Angle by 0.001°. Everything Changed."*
 
 Two identical double pendulums start 0.001° apart. Their tips are 0.017 mm apart at the start and 10 cm apart after 8.82 s. All numbers come from validated simulations in this repository.

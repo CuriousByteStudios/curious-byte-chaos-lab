@@ -5,7 +5,7 @@ Two identical double pendulums. Same mass, same rods, same gravity, same equatio
 
 We simulated it properly and measured how long a prediction survives. Then we ran 500 pendulums at once, swept the starting difference from a millionth of a degree to a full degree, and mapped 65,536 starting positions to see where the pendulum is calm and where it's chaotic.
 
-▶ Try the experiment yourself in the Chaos Lab: [CHAOS LAB URL — add after deployment]
+▶ Try the experiment yourself in the Chaos Lab: https://curious-byte-chaos-lab.onrender.com
 
 What we found
 • 0.001° difference → tips 10 cm apart after 8.82 s, more than 1 m apart after 11.7 s

@@ -21,4 +21,4 @@ Our own simulation. Planar double pendulum (1 kg, 1 m, 1 kg, 1 m, g = 9.81), ful
 
 Limitations: this is an ideal model with no friction or air, and the Lyapunov values are finite-time estimates.
 Tools: Python/NumPy/SciPy, three.js for the visuals.
-The interactive version runs in the browser: [CHAOS LAB URL]. The video is on our channel if you want the walkthrough: [EPISODE URL].
+The interactive version runs in the browser: https://curious-byte-chaos-lab.onrender.com. The video is on our channel if you want the walkthrough: [EPISODE URL].
